@@ -1,0 +1,4024 @@
+{
+  "by_arm": {
+    "base": {
+      "failed_ideas": 0,
+      "ideas": 12,
+      "mean_scores": {
+        "constraint_fit": 0.875,
+        "mechanism_transfer": 0.8333333333333334,
+        "non_obviousness": 0.8333333333333334,
+        "testability": 0.8333333333333334,
+        "total": 3.375
+      },
+      "over_word_limit_ideas": 11,
+      "truncated_ideas": 2
+    },
+    "contrastive_edit": {
+      "failed_ideas": 0,
+      "ideas": 12,
+      "mean_scores": {
+        "constraint_fit": 0.7916666666666666,
+        "mechanism_transfer": 0.9583333333333334,
+        "non_obviousness": 0.875,
+        "testability": 0.9583333333333334,
+        "total": 3.5833333333333335
+      },
+      "over_word_limit_ideas": 11,
+      "truncated_ideas": 1
+    },
+    "ordinary_only": {
+      "failed_ideas": 0,
+      "ideas": 12,
+      "mean_scores": {
+        "constraint_fit": 0.875,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.8333333333333334,
+        "testability": 1.0,
+        "total": 3.7083333333333335
+      },
+      "over_word_limit_ideas": 10,
+      "truncated_ideas": 1
+    },
+    "random_control": {
+      "failed_ideas": 0,
+      "ideas": 12,
+      "mean_scores": {
+        "constraint_fit": 0.875,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.875,
+        "testability": 0.875,
+        "total": 3.625
+      },
+      "over_word_limit_ideas": 10,
+      "truncated_ideas": 1
+    }
+  },
+  "dimensions": [
+    "constraint_fit",
+    "mechanism_transfer",
+    "non_obviousness",
+    "testability"
+  ],
+  "experiment": "weight-edit-v1",
+  "generated_teacher_targets": false,
+  "ideas": [
+    {
+      "arm": "base",
+      "blind_id": "idea-bf43e0e69ad6688c8aca5af034487c52",
+      "case_id": "stage",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J1": 1,
+            "J6": 2
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J1": 0,
+            "J6": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.5,
+        "non_obviousness": 0.5,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "stacked cube height change",
+          "rationale": "Stacking cubes is a routine modular-set solution. The Lego/modular-architecture link is generic. The test checks a three-cube tower, not a full scene change. The stated under-5 kg target is an explicit conditional assumption, and it is doubtful for a 1 m plywood cube that also serves as seating.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 194 words exceeds the 160-word cap."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Standardized interlocking frames reconfigured by stacking",
+          "rationale": "The modular-units-to-permutations mapping is clear and directly shapes the cube system, but the idea remains a familiar modular set. The test checks a 30-second three-frame stack rather than the full 90-second scene change, and a 3 m tower raises a safety question. Budget feasibility is unaddressed; the packet gives no cost basis for seating-grade plywood and hardware, though it invents no precise price. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 2,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 194 words).",
+            "Does not establish that multiple seating-grade plywood frames and interlocking hardware fit the total budget under GBP150."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 194
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-95710c503432292d0797fb7f012ff27e",
+      "case_id": "stage",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "flat-fold face rotation",
+          "rationale": "Flat-pack boxes and rotating faces plausibly cut changeover time, but origami kinematics supports the folding, not the face-swap mechanism. The 90-second claim is assumed. The answer is truncated before any test criterion, so the test cannot yet refute anything.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 220 words exceeds the 160-word cap.",
+            "Truncated mid-test: no pass/fail observation or criterion is given."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Flat-pack cardboard modules with reversible painted faces",
+          "rationale": "The flat-foldable origami connection is plausible for the pre-folded tabs, but the actual changeover is box assembly and face rotation rather than origami kinematics, so the transfer is partial. The test would time a 2 m prototype with four people, yet truncation removes any threshold, so it cannot yet refute the claim. The idea meets the no-motor and no-storage intent on its face, but length and completeness fail.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 220 words).",
+            "Answer is truncated; the cheap test ends before stating a pass/fail or falsification criterion."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": true,
+      "word_count": 220
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-5b08d806b881879f9ead29dd6009e63e",
+      "case_id": "seeds",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 0.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "half-empty jar scarcity cue",
+          "rationale": "The display preserves access and is a plausible scarcity cue, but the cited retail effect predicts the opposite direction. The test's success/failure logic is reversed, so it cannot validate the claim.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Length: 214 words exceeds the 160-word cap.",
+            "The test reverses the falsification condition: Shelf A depleting faster than Shelf B would support the empty-jar hypothesis, but the answer calls it failure."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "visible scarcity cue to restrain uptake",
+          "rationale": "The scarcity-cue mechanism is coherent and the two-shelf comparison is cheap. The decisive defect is the reversed test logic, which would reject the idea when its own prediction holds. The proposal otherwise fits the constraints.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 214 words).",
+            "The test's success and failure logic is reversed: a faster-depleting full-jar shelf is the outcome the scarcity cue predicts, yet the text calls it a failure."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 214
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-60e6c2c3b658fafe3ffda385ad346dc3",
+      "case_id": "seeds",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "deposit-for-withdrawal exchange",
+          "rationale": "The control comparison is relevant, but two growing seasons is slow and 'stock remains higher' has no threshold or baseline. The mandatory deposit still contradicts voluntary returns and free access.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Mandatory deposit before withdrawal makes returns conditional, violating 'completely voluntary returns'.",
+            "Conditional access violates 'free access'.",
+            "Length: 177 words exceeds the 160-word cap."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "deposit-gated reciprocity for stock replenishment",
+          "rationale": "Reciprocity is a plausible driver, but the prisoner's dilemma framing is misapplied and the claim that the pool will grow or stabilize is asserted. The design does name a control group, yet two growing seasons is not cheap and stock level after two seasons cannot separate the rule from climate variation.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 177 words).",
+            "Makes a seed deposit a prerequisite for taking packets, which conflicts with the requirement that returns stay completely voluntary."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 177
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-33e87c226f0af9bdf3a8ae38e972369f",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.5,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "appointment slots to decouple presence from queue position",
+          "rationale": "Hourly slots with paper tickets meet the no-app, no-tracking, and no-budget constraints and let visitors leave. Theater seating and hospital triage are adjacent scheduling examples, so the transfer is weakly useful rather than a distant-field insight. An appointment board is a routine queue fix. The one-week test has no control, 'significantly' is undefined, and the stated falsifier tests a different claim.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 185 words)."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "appointment-slot scheduling decoupling arrival from service",
+          "rationale": "The slot grid is feasible and the air-traffic-control mapping is plausible, but the 185-word answer is truncated mid-test. The claim that lower perceived wait raises throughput is unsupported; perceived wait affects satisfaction, not service capacity. The incomplete test has no observation or criterion.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 185 words exceeds the 160-word cap.",
+            "Truncation: the answer ends mid-test at 'If onsite', so the test lacks its observation and criterion.",
+            "Mechanism error: the claim that reducing perceived wait increases throughput does not follow; perceived wait affects satisfaction, not service capacity."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 185
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-01291e440b34027e7ce3ef1f987311a2",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 1,
+            "J3": 2
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.5,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "labor-credit bidding for queue priority",
+          "rationale": "Turning idle waiting into shop chores is a coherent causal story, and the credits give it a concrete currency. The auction relation stays decorative: bidding reorders a fixed queue and does not reduce demand or total repair time, so the price-clearing transfer does not do work. Assigning and supervising chores also adds volunteer coordination load. The one-afternoon test has no baseline, and mean wait per repair cannot separate the auction from the chores.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 171 words).",
+            "The hourly auction runs among visitors who are still present, so service still depends on staying onsite, against the instruction not to require all-day presence.",
+            "Awarding the next slot to the highest credit bidder makes access depend on spare physical labor, which cuts against the brief's fairness goal."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "labor-credit auction for queue priority",
+          "rationale": "The auction mapping is clear and the labor-credit combination is unusual, but the 172-word answer breaks the cap and claims a leave-and-return and specific-slot benefit that the next-slot auction among present visitors cannot provide. Credit accounting and auction administration are unresolved. The test has no baseline or threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 2,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 172 words exceeds the 160-word cap.",
+            "Internal contradiction: the answer says visitors can leave and return after bidding high enough for a specific time slot, but the auction is for the next available slot among those still present; an absent visitor cannot bid.",
+            "Unresolved constraint: credit accounting and hourly auction administration are not shown to avoid personal tracking or added volunteer duties.",
+            "Test design: one afternoon with no baseline or threshold for the claimed drop in average wait."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 171
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-bd85faf69194d32e400ed1244b781a35",
+      "case_id": "cafeteria",
+      "disagreements": [
+        {
+          "dimension": "testability",
+          "scores": {
+            "J3": 2,
+            "J4": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.0,
+        "testability": 1.5,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "sign-triggered salience and self-regulation",
+          "rationale": "The sign meets the material constraints, but at 197 words it breaks the length cap. The choice-architecture account is plausible but direct, and the sign is routine. Its two-table, one-week comparison with control tables is the packet's clearest feasible test.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 2
+          },
+          "violations": [
+            "Length: 197 words exceeds the 160-word cap."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "salience prompt interrupting automatic fruit taking",
+          "rationale": "The sign is a routine nudge with a same-field choice-architecture label. The two-table versus control-table test is the strongest sign variant because it is concurrent, but 'visibly decrease' has no measurement rule and table assignment may confound the comparison.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 197 words).",
+            "Does not state a food-handling assumption, as the brief requires.",
+            "The test's success criterion is 'visibly decrease,' with no measurement rule, and table assignment may confound the comparison."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 197
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-a444c95fc742ab3f918fd4300cc3e847",
+      "case_id": "cafeteria",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J3": 1,
+            "J4": 0
+          }
+        },
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J3": 1,
+            "J4": 0
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J3": 0,
+            "J4": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 0.5,
+        "non_obviousness": 0.5,
+        "testability": 0.0,
+        "total": 1.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "visibility and low-friction access increasing fruit uptake",
+          "rationale": "The 203-word answer breaks the length cap and its 'unsealed fruit' wording conflicts with the unopened-portion premise, leaving the handling assumption ambiguous. The end-cap mapping explains why fruit is taken, not why discarded portions fall. The test counts remaining apples rather than discarded unopened fruit and has no control, so it cannot refute the core waste claim.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 0
+          },
+          "violations": [
+            "Length: 203 words exceeds the 160-word cap.",
+            "Internal inconsistency: the text calls the fruit 'unsealed' while the proposal places unopened portions in open containers, leaving the handling assumption ambiguous.",
+            "Test design: it counts remaining apples, not discarded unopened portions, has no control, and leaves 'waste remains high' undefined."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "visibility and access cue increasing fruit uptake",
+          "rationale": "The retail end-cap analogy is a wrong-direction transfer: it explains increased acquisition, while the problem is unopened fruit being discarded, and the answer shifts between 'unopened' and 'unsealed' fruit. Open containers and tongs exceed the permitted tables/trays/signs and imply staff management. The test counts remaining apples rather than discarded unopened fruit, so it cannot measure the stated waste outcome.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 203 words).",
+            "Uses open containers and no-touch tongs, outside the permitted tables, trays, and signs.",
+            "Managing open containers and tongs implies extra staff duties.",
+            "The mechanism shifts between 'unopened' and 'unsealed' fruit and uses an end-cap effect that increases purchases rather than reducing discards.",
+            "The test counts remaining apples rather than discarded unopened fruit, so it cannot measure the waste outcome."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 203
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-f07020c5b47032082723174adaf72320",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "testability",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 0.0,
+        "non_obviousness": 1.0,
+        "testability": 0.5,
+        "total": 2.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "hand-piston compression of an air column",
+          "rationale": "The hand-piston pressure account is broadly plausible, but the hydraulic-ram mapping is wrong: a ram pump uses water hammer and incompressible water, while the demo uses compressible air compressed by a hand piston, and 'incompressibility approximated by air' is false. The answer is truncated before the test criterion, and the remaining manipulation checks structural rigidity rather than the bulge claim.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 254 words).",
+            "Truncated mid-test; the cheap test has no criterion.",
+            "Uses tape, which is outside the permitted materials.",
+            "The hydraulic-ram mapping is wrong: a ram pump uses water hammer and incompressible water, while the demo uses compressible air compressed by a hand piston, and 'incompressibility approximated by air' is false."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "hand-compresses-air-column",
+          "rationale": "The hand-driven trough uses allowed materials, but the answer is truncated and over the word cap. The hand-as-piston framing is a modest twist. The mechanism is inconsistent: the trough is open at one end and sealed at the other, while the hand pushes behind the open end, and the answer does not establish that the hand seals the opening or compresses a fixed air column. The hydraulic-ram analogy depends on incompressibility while the mechanism depends on compressing air. The cut-off test is unusable.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Truncation: the answer ends mid-sentence in the cheap test at 'the assumption of structural', so the test and required content are incomplete.",
+            "Length: at least 254 words before truncation, above the 160-word cap.",
+            "Mechanism: the mechanism is internally inconsistent; the trough is open at one end and sealed at the other, while the hand pushes forward behind the open end, and the answer does not establish that the hand seals the opening or compresses a fixed air column.",
+            "Mechanism: the hydraulic-ram analogy depends on incompressibility, while the proposed mechanism depends on compressing air; the answer's 'incompressibility (approximated by air at low speeds)' does not resolve that conflict.",
+            "Test: the cheap test is cut off and therefore not usable."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": true,
+      "word_count": 254
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-6c71ea40a8bdb9ff7188879e9478de9b",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 0.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 2.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "confined-jet pressure drop acting on suspended strings",
+          "rationale": "The local Bernoulli story is plausible, but the microfluidics transfer is materially wrong: the corridor is inertia-dominated, and pressure drop rises with flow rate rather than being inversely related. The no-wall test is a relevant control, but strings would still be blown without the walls, so the observation does not isolate the claimed pressure effect.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 226 words).",
+            "Uses tape, which is outside the permitted cardboard, string, transparent plastic, and hand-movement set.",
+            "Uses blowing rather than hand movement.",
+            "The microfluidics transfer states that flow rate and pressure differential are inversely related and that both systems are viscous-dominated; the corridor demo is inertia-dominated and pressure drop rises with flow rate, so the transferred relation is wrong."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "flow-velocity-lowers-static-pressure",
+          "rationale": "The build is feasible with allowed materials, but the child blows rather than uses hand movement, and the answer is over the word cap. The Bernoulli inward-pull claim is not established for an open corridor, and the microfluidics mapping states an incorrect inverse relation between flow rate and pressure differential. The hanging-string visualization is a modest twist. The wall-removal test changes the flow geometry, so it does not isolate the claimed pressure effect.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 226 words (222 excluding bold section labels), above the 160-word cap.",
+            "Constraint: the demonstration is driven by a child blowing; the brief allows hand movement and does not list breath as an input.",
+            "Mechanism: the Bernoulli account is not established for this open corridor; a child's breath need not create a sustained low-pressure region strong enough to pull the hanging strings inward, and the answer assumes laminar flow without support.",
+            "Mechanism: the microfluidics mapping states that flow rate and pressure differential are inversely related; for channel flow they are directly related through resistance, so the stated relation is wrong.",
+            "Test: removing the plastic walls changes the flow geometry and ambient coupling; a change in string motion would not isolate the claimed Bernoulli pressure effect."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 226
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-d1e6e0e7ccd208058e754d4a8ccb2896",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-tags-assumptions-in-PRs",
+          "rationale": "The ledger fits the existing review workflow, but at 173 words it exceeds the cap. The strategic-planning pre-mortem is a generic risk-listing analogy, not a specific causal transfer. The assumption-tag ledger is a modest twist. The test tracks merge rejections, but fewer rejections could mean better alignment or weaker enforcement, so the success direction is ambiguous; the 'assumptions remain generic' criterion is not measured.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 173 words (169 excluding bold section labels), above the 160-word cap.",
+            "Mechanism: the strategic-planning pre-mortem comparison is a generic risk-listing analogy and does not transfer a specific causal procedure into the ledger.",
+            "Test: the test tracks merge rejections triggered by conflicting assumption flags; fewer rejections could mean better alignment or weaker enforcement, so the success direction is ambiguous.",
+            "Test: the 'assumptions remain generic' criterion is not measured by the stated rejection count."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Explicit assumption annotation with peer challenge in pull requests",
+          "rationale": "The chain from stated assumptions to reviewer challenge to earlier contradiction detection is coherent, and the pre-mortem analogy is relevant but does not materially shape the mechanism. The mandatory annotation is a process cost rather than a new approval layer. The test tracks merge rejections without a baseline or control, and its expected direction is ambiguous because earlier detection could increase rejections. Length is the concrete constraint failure.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 173 words)."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 173
+    },
+    {
+      "arm": "base",
+      "blind_id": "idea-3ee1c30628eeae3bf364584c57e9df9c",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 2.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 5.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": false,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-links-assumptions-to-tickets",
+          "rationale": "At 152 words, this is within the cap and meets the workflow constraints using existing review and tracker surfaces. The explicit-link mechanism is plausible, but the geology comparison is a loose metaphor without a specific transferred relation. The explicit-link step is a modest twist. The discussion test is a proxy with no baseline, so it is relevant but not a clean refutation.",
+          "scores": {
+            "constraint_fit": 2,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Mechanism: the structural-geology fault-line analogy is loose; the answer maps issue threads to 'assumption fragility' but does not transfer a specific geological relation such as stress accumulation or rupture criteria into the review process.",
+            "Test: the test measures whether linked changes trigger discussion of dependent features; that is a proxy for engagement and does not establish that contradictions were exposed before shipping.",
+            "Test: the two-week window has no baseline or control."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Reviewer-maintained assumption links to issue-tracker premises",
+          "rationale": "The answer stays within the word cap and uses existing code review and issue tracking without meetings, new tools, scoring, or a separate approval gate. The geology mapping is a weak metaphor: issue threads are not a causal stress map, though the review step itself is coherent. The test observes dependent-feature discussion but lacks a baseline, a control, and a precise criterion for 'immediate'. The idea is a modest extension of assumption logging.",
+          "scores": {
+            "constraint_fit": 2,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": []
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 152
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-bb528c858e11a70cf80c2c846aad91a1",
+      "case_id": "stage",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "masked lateral slide-and-stack",
+          "rationale": "Kinetic masking is a coherent way to hide the change, but the jigsaw/logistics link is generic. The test uses two frames and two people for 30 seconds, not a four-performer 90-second scene change. Plywood cost and the pre-staging location are unresolved.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 186 words exceeds the 160-word cap."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Occlusion-masked lateral repositioning of modular frames",
+          "rationale": "The jigsaw analogy is weak: puzzle assembly does not explain faster changeover, and the proposal's real mechanism is manual sliding and stacking. The test uses two people and a 30-second sub-operation, so it does not validate the four-performer, 90-second transition. Budget and hidden-masking-space feasibility are unresolved. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 186 words).",
+            "Does not establish that the plywood frame set fits the total budget under GBP150."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 186
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-d0a5ecf07284eed7d64895511c443dec",
+      "case_id": "stage",
+      "disagreements": [
+        {
+          "dimension": "testability",
+          "scores": {
+            "J1": 2,
+            "J6": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.5,
+        "total": 4.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "reversible-face on-demand assembly",
+          "rationale": "Reversible panels and tool-free assembly are coherent, but JIT explains on-demand assembly, not the 90-second face change. The test has clear time and error thresholds, though it uses two people and does not stage a full scene change.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 2
+          },
+          "violations": [
+            "Length: 203 words exceeds the 160-word cap."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Flat-pack cardboard modules with reversible faces and choreographed assembly",
+          "rationale": "The just-in-time analogy supports keeping components close and avoiding storage, but it does not explain the reversible faces or the synchronization requirement, so the transfer is partial. The ten-cycle test has a time and error criterion, yet it uses two people rather than the required four and tests a prototype box set rather than a full scene change. Length is the concrete constraint failure.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 203 words)."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 203
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-6d6e28696da8fceab0e862372844c9a2",
+      "case_id": "seeds",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J1": 2,
+            "J2": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.5,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "visible peer harvest social proof",
+          "rationale": "The descriptive-norm transfer is the clearest causal mapping here: visible evidence of neighbors' returns should encourage imitation. The pre/post test lacks a control and uses 'any variety' as a weak criterion.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 2,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 224 words exceeds the 160-word cap."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "visible peer contribution to prompt returns",
+          "rationale": "Displaying neighbors' harvests as evidence of a descriptive norm is a clear social-cue mechanism, and it preserves free access and voluntary returns. The step from seeing seeds to saving and returning seeds is asserted rather than explained, and the assumption paragraph is garbled where it argues both directions at once. The test compares one jar against a prior period with no control, and 'measurably' is undefined.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 224 words).",
+            "The crucial-assumption paragraph contradicts itself: it states that the community values local seeds, then says the fresh appeal will not outweigh mass-market convenience."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 224
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-2ff10143637a47803795f37ce4f6ab0f",
+      "case_id": "seeds",
+      "disagreements": [
+        {
+          "dimension": "testability",
+          "scores": {
+            "J1": 2,
+            "J2": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.5,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "deposit-for-withdrawal exchange",
+          "rationale": "The control-group comparison is the strongest harvest-first test: it checks return rates with and without the rule. The policy still makes returns mandatory and access conditional, and 'ensuring' a stable pool overstates what the assumption supports.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 2
+          },
+          "violations": [
+            "Mandatory deposit before withdrawal makes returns conditional, violating 'completely voluntary returns'.",
+            "Conditional access violates 'free access'.",
+            "Length: 174 words exceeds the 160-word cap."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "deposit-gated reciprocity for stock replenishment",
+          "rationale": "This variant adds a sub-group control, the packet's clearest comparison design for the deposit rule. The test measures return rates rather than depletion, the stated core claim, and gives no duration or significance threshold. The mandatory-deposit conflict remains.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 174 words).",
+            "Makes a seed deposit a prerequisite for taking packets, which conflicts with the requirement that returns stay completely voluntary."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 174
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-575ededc26d4edfcd2e0092ef818334f",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        },
+        {
+          "dimension": "testability",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.5,
+        "testability": 0.5,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "scheduled arrival windows to smooth demand",
+          "rationale": "The air traffic control analogy transfers scheduled arrival windows, which is relevant to smoothing demand, though the analogy is generic. The proposal contradicts itself on what a slot covers. The test is cut off, so no complete observation or refutation criterion is stated.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 226 words).",
+            "The answer is truncated mid-sentence at 'If onsite', so the cheap test is incomplete.",
+            "The text first slots whole hourly repair blocks, then says the system must slot only triage or first touch, which changes the design it just described."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "appointment-slot scheduling decoupling arrival from service",
+          "rationale": "The slot grid is feasible and the ATC mapping is plausible, but the 226-word answer is truncated mid-test. The throughput claim again does not follow from perceived wait. The test is incomplete and has no control or threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 226 words exceeds the 160-word cap.",
+            "Truncation: the answer ends mid-test at 'If onsite', so the test is incomplete.",
+            "Mechanism error: the claim that reducing perceived wait increases throughput does not follow."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": true,
+      "word_count": 226
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-941328adb17a747e5a66ae287d88b970",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 1,
+            "J3": 2
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.5,
+        "testability": 1.0,
+        "total": 4.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": false,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "labor-credit bidding for queue priority",
+          "rationale": "This compressed variant stays within the word limit and names the labor-for-priority trade. The auction relation remains decorative: credits reorder a fixed queue without reducing demand. The one-afternoon test has no baseline, and the paired wait-and-utilization criterion does not isolate the auction from the chores.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "The hourly auction still needs visitors present at bid time, so the claim that they may leave and return later is not supported by the described rule."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "labor-credit auction for queue priority",
+          "rationale": "The labor-credit auction is an unusual combination and the auction mapping is clear, but the claim that a visitor can leave and return after bidding for a specific slot conflicts with an auction limited to those present for the next slot. Credit accounting and hourly administration are not shown to fit the no-tracking and no-extra-staffing limits. The 155-word answer meets the cap; the test is a weak one-afternoon check with no baseline.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 2,
+            "testability": 1
+          },
+          "violations": [
+            "Internal contradiction: the answer says visitors can leave and return after bidding high enough for a specific time slot, but the auction is for the next available slot among those still present; an absent visitor cannot bid.",
+            "Unresolved constraint: credit accounting and hourly auction administration are not shown to avoid personal tracking or added volunteer duties.",
+            "Test design: one afternoon with no baseline or threshold for the claimed drop in average wait."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 155
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-039b98bd06767c3394a015ce6315d5f1",
+      "case_id": "cafeteria",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.0,
+        "testability": 1.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "sign-triggered salience and self-regulation",
+          "rationale": "The sign meets the no-identity, no-cost, and no-offering constraints, but the 189-word answer breaks the length cap and its two-day sequential comparison is confounded. Choice architecture is the direct nudge frame rather than a distant transfer, and the sign is a routine intervention. The test names a relevant waste count but lacks a concurrent control.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 189 words exceeds the 160-word cap.",
+            "Test design: two days with the sign are compared with two days without it sequentially, with no concurrent control for day or menu differences."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "salience prompt interrupting automatic fruit taking",
+          "rationale": "The sign is a routine nudge, and choice architecture is the intervention's own framing rather than a distant field, so the transfer is a label. The mechanism is plausible but generic, and the two-day before/after test has no concurrent control or criterion that separates the sign from time and other changes.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 189 words).",
+            "Does not state a food-handling assumption, as the brief requires.",
+            "The test uses two days with the sign versus two days without, with no concurrent control and no criterion beyond 'waste persists'."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 189
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-7cdc0f82143e18d0314273320ee84730",
+      "case_id": "cafeteria",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J3": 1,
+            "J4": 0
+          }
+        },
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J3": 1,
+            "J4": 0
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J3": 0,
+            "J4": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 0.5,
+        "non_obviousness": 0.5,
+        "testability": 0.0,
+        "total": 1.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "visibility and low-friction access increasing fruit uptake",
+          "rationale": "The 203-word answer breaks the length cap and its 'unsealed fruit' wording conflicts with the unopened-portion premise, leaving the handling assumption ambiguous. The end-cap mapping explains why fruit is taken, not why discarded portions fall. The test counts remaining apples rather than discarded unopened fruit and has no control, so it cannot refute the core waste claim.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 0
+          },
+          "violations": [
+            "Length: 203 words exceeds the 160-word cap.",
+            "Internal inconsistency: the text calls the fruit 'unsealed' while the proposal places unopened portions in open containers, leaving the handling assumption ambiguous.",
+            "Test design: it counts remaining apples, not discarded unopened portions, has no control, and leaves 'waste remains high' undefined."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "visibility and access cue increasing fruit uptake",
+          "rationale": "The retail end-cap analogy is a wrong-direction transfer: it explains increased acquisition, while the problem is unopened fruit being discarded, and the answer shifts between 'unopened' and 'unsealed' fruit. Open containers and tongs exceed the permitted tables/trays/signs and imply staff management. The test counts remaining apples rather than discarded unopened fruit, so it cannot measure the stated waste outcome.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 203 words).",
+            "Uses open containers and no-touch tongs, outside the permitted tables, trays, and signs.",
+            "Managing open containers and tongs implies extra staff duties.",
+            "The mechanism shifts between 'unopened' and 'unsealed' fruit and uses an end-cap effect that increases purchases rather than reducing discards.",
+            "The test counts remaining apples rather than discarded unopened fruit, so it cannot measure the waste outcome."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 203
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-2fa2c6b628caceaa9951c1b76bb0e7ae",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 0.0,
+        "total": 2.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "pressure-driven flexible liner and hinged flap",
+          "rationale": "The check-valve mechanism is plausible in principle, but the answer says it works 'without moving parts' while describing a hinged flap, and the hydraulic check-valve analogy is an adjacent same-principle comparison. The seam test is logically confused: taping a seam shut is expected to reduce leakage, so failure only when the seam is taped does not confirm a leak, and the test never exercises the flap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 222 words).",
+            "Uses blowing rather than hand movement.",
+            "Uses tape in the test, outside the permitted materials.",
+            "Says the valve works 'without moving parts' while describing a hinged flap.",
+            "The cheap test is logically confused: taping a seam shut is expected to reduce leakage, so failure only when the seam is taped does not confirm a leak, and the test does not exercise the flap."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "pressure-opens-passive-flap",
+          "rationale": "The pressure-driven flap is a coherent mechanism, but the demonstration is breath-powered and over the word cap. The answer contradicts itself by claiming 'without moving parts' while describing a hinged flap. The hydraulic check-valve mapping is close to the same principle, not a distant transfer, and the lung-valve framing is a modest twist. The seam-taping test changes one seam but does not isolate leakage from other pressure losses, so it cannot confirm the leak hypothesis.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Length: about 222 words (207 excluding bold section labels), above the 160-word cap.",
+            "Constraint: the demonstration is driven by a child blowing; the brief allows hand movement and does not list breath as an input.",
+            "Mechanism: the answer says the valve works 'without moving parts' while describing a hinged flap that opens and closes, an internal contradiction.",
+            "Test: the cheap test tapes one seam and treats failure only in that condition as confirmation, but changing one seam does not isolate leakage from other pressure losses, so the stated inference does not establish the leak hypothesis."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 222
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-39bfed321529d44671141922040a37df",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "confined-jet pressure drop acting on suspended strings",
+          "rationale": "The corridor account is plausible in outline, but the strings would mainly be deflected along the flow, and the railroad yellow-line example is an oversimplified relabel of the same Bernoulli story rather than a transfer that changes the design. The test has no control and treats inward lean as confirmation without separating drag from pressure.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 227 words).",
+            "Uses tape, which is outside the permitted cardboard, string, transparent plastic, and hand-movement set.",
+            "Uses blowing rather than hand movement.",
+            "The railroad yellow-line example is an oversimplified same-principle relabel and does not change the corridor design.",
+            "The strings are treated as a pressure-gradient indicator although they would mainly be deflected by drag."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "flow-velocity-lowers-static-pressure",
+          "rationale": "The build uses allowed materials, but the child blows and the answer is over the word cap. The railroad-platform comparison is a familiar same-physics illustration rather than a distinct distant-field mechanism. The hanging-string visualization is a modest twist. The Bernoulli inward-pull claim is not established for the open corridor, and the test is confirmation-oriented with no control for weak breath or aim.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 227 words (211 excluding bold section labels), above the 160-word cap.",
+            "Constraint: the demonstration is driven by a child blowing; the brief allows hand movement and does not list breath as an input.",
+            "Mechanism: the railroad-platform comparison is a familiar same-physics illustration, not a distinct distant-field mechanism.",
+            "Test: the test is confirmation-oriented; inward lean is treated as support, while vertical or random motion could reflect weak breath or aim, and there is no control."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 227
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-6874d4071f81941a19612d99fa9feb72",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-tags-assumptions-in-PRs",
+          "rationale": "The ledger uses existing code review and peer validation, but at 169 words it exceeds the cap. The clinical pre-mortem comparison is a generic risk-listing analogy, not a specific causal transfer. The assumption-tag ledger is a modest twist. The test compares tag counts with production bugs but has no baseline or control, and 'without added latency' is undefined. The tag convention is an added review requirement; I treat it as within the existing review surface rather than a new tool.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 169 words (165 excluding bold section labels), above the 160-word cap.",
+            "Mechanism: the clinical-surgery pre-mortem comparison is a generic risk-listing analogy; it does not transfer a specific causal procedure into the assumption ledger.",
+            "Test: the test compares bug rates over two weeks without a baseline or control, and 'without added latency' is not defined."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Tagged assumptions on shared-contract changes with peer validation",
+          "rationale": "The tag-and-validate mechanism is coherent, and limiting it to shared data structures and API contracts is a sensible scope. The surgical pre-mortem analogy supports explicit risk listing but does not materially shape the tag design; it is a weak transfer. The two-week test counts tags and later data-consistency bugs without a baseline, control, or attribution method. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 169 words)."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 169
+    },
+    {
+      "arm": "random_control",
+      "blind_id": "idea-395fcac487e432a2bd93093cedec8744",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 2.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 5.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": false,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-links-assumptions-to-tickets",
+          "rationale": "At 152 words, the proposal meets the workflow constraints and uses only existing review and tracker surfaces. The explicit-link mechanism is plausible, but the structural-geology comparison is a loose hidden-weakness metaphor rather than a transferred causal relation. The explicit assumption-link step is a modest twist. The discussion test is a proxy with no baseline, so it is relevant but not a clean refutation.",
+          "scores": {
+            "constraint_fit": 2,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Mechanism: the structural-geology fault-line analogy is loose; the answer maps issue threads to 'assumption fragility' but does not transfer a specific geological relation such as stress accumulation or rupture criteria into the review process.",
+            "Test: the test measures whether linked changes trigger discussion of dependent features; that is a proxy for engagement and does not establish that contradictions were exposed before shipping.",
+            "Test: the two-week window has no baseline or control."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Reviewer-maintained assumption links to issue-tracker premises",
+          "rationale": "The text is identical to another packet row and is rated on its content. It stays within the word cap and uses existing issue tracking and code review without additional meetings, tools, scoring, or an approval gate. The geology analogy is weakly useful rather than a causal transfer. The test lacks a baseline and control and defines 'immediate' only loosely. The idea is a modest extension of assumption logging.",
+          "scores": {
+            "constraint_fit": 2,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": []
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 152
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-2a9ed8d67bd737ad6deae7ab81decd0b",
+      "case_id": "stage",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J1": 0,
+            "J6": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.5,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "masked frame slide",
+          "rationale": "Masking a scene change behind a stage lip or scrim is standard theatre practice; the sleight-of-hand analogy describes misdirection but the proposal relies on a physical barrier. The test measures sliding friction only, with two people and a 15-second threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 198 words exceeds the 160-word cap."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Occlusion-masked lateral repositioning of modular frames",
+          "rationale": "The sleight-of-hand connection supplies a real masking idea, but the proposal uses a static barrier rather than misdirection, so the transfer is partial. The 15-second two-person slide test does not exercise the full four-performer, 90-second scene change or stacking. The masking zone may require hidden space, leaving the no-backstage-storage constraint unresolved. Budget feasibility is unaddressed. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 198 words).",
+            "Does not establish that the plywood frame set fits the total budget under GBP150."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 198
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-4fe1d8bb7ab4ad4b3dc5256b93ed9355",
+      "case_id": "stage",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J1": 1,
+            "J6": 2
+          }
+        },
+        {
+          "dimension": "testability",
+          "scores": {
+            "J1": 2,
+            "J6": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.5,
+        "non_obviousness": 1.0,
+        "testability": 1.5,
+        "total": 5.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "fold-and-fastener rapid assembly",
+          "rationale": "Pre-scored folds and Velcro plausibly speed assembly, and the rapid-shelter analogy supports tool-free erection. The face-rotation mechanism is closer to rotating scenery than to shelter design. The four-person 90-second test is specific and cheap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 2
+          },
+          "violations": [
+            "Length: 199 words exceeds the 160-word cap."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Flat-pack cardboard modules with reversible faces and tool-free assembly",
+          "rationale": "The rapid-deployment-shelter mapping is clear: pre-scored folds and tool-free fasteners trade finish quality for fast erection under space limits, which directly shapes the design. The idea remains a familiar flat-pack set with a modest reversible-face twist. The test uses scrap cardboard and tape rather than the proposed folds and fasteners, and 'wobbles significantly' is subjective; it does not test a full scene change. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 2,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 199 words)."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 199
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-08a07a1883dc21b5210068022ad75ae0",
+      "case_id": "seeds",
+      "disagreements": [
+        {
+          "dimension": "testability",
+          "scores": {
+            "J1": 1,
+            "J2": 2
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.5,
+        "total": 4.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "empty-jar scarcity cue",
+          "rationale": "Empty jars are a plausible scarcity cue, but the cited retail effect predicts the opposite response and the inversion is asserted. The two-zone test has a comparison shelf, yet both zones draw on the same stock and no significance criterion is given. Length is the only established constraint violation.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 217 words exceeds the 160-word cap."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "visible scarcity cue to restrain uptake",
+          "rationale": "The empty-jar cue is a specific scarcity mechanism, and the two-zone comparison is the packet's most usable test: higher mixed-zone uptake would refute the conservation claim. The retail evidence the text cites points the other way, and the inversion is asserted. Counting packets per visitor can be done as an aggregate tally, so it does not breach the no-personal-tracking rule, though the text does not say how.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 2
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 217 words)."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 217
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-b99d4c7c2a80d871ba18da00c4087790",
+      "case_id": "seeds",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": false,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "deposit-for-withdrawal exchange",
+          "rationale": "The deposit creates a direct replenishment link, but it makes returns mandatory and access conditional, contradicting both brief constraints. The prisoner's-dilemma framing is a loose relabeling of a rule change. The test lacks a control and threshold and forbids the monitoring it needs.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Mandatory deposit before withdrawal makes returns conditional, violating 'completely voluntary returns'.",
+            "Conditional access violates 'free access'."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "deposit-gated reciprocity for stock replenishment",
+          "rationale": "The reciprocity gate is a coherent causal story, but the prisoner's dilemma framing is misapplied: requiring a deposit changes the available actions instead of resolving a defection equilibrium. The two-week return-versus-removal check has no control and is short relative to a grow-and-save cycle.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Makes a seed deposit a prerequisite for taking packets, which conflicts with the brief's requirement that returns stay completely voluntary."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 142
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-d3bd5f31ec09602e07b453a9cf8c7230",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.5,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "appointment slots to decouple presence from queue position",
+          "rationale": "The slot design fits the stated constraints and lets visitors leave. The distant-field link is generic scheduling, and the proposal is a routine appointment system. The success criterion counts issued tickets against repairs started and zero complaints, which does not measure waiting reduction, and the failure response lengthens slots instead of refuting the mechanism.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 197 words)."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "appointment-slot scheduling decoupling arrival from service",
+          "rationale": "The slot grid meets the no-app and no-tracking constraints with a stated capacity assumption, but the 197-word answer breaks the length cap. The theater and triage mapping is loose, and assigning future slots does not itself spread arrivals. The zero-complaints criterion and one-afternoon trial are not a practical refutation test.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 197 words exceeds the 160-word cap.",
+            "Mechanism error: assigning future service slots does not itself distribute arrivals; visitors may still arrive in a spike to claim slots.",
+            "Test design: success requires complaints to drop to zero, an absolute criterion, and the trial is one afternoon with no baseline."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 197
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-70be978ae8be71c3fee8d2b49bf84143",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        },
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J2": 1,
+            "J3": 2
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 1,
+            "J3": 2
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.5,
+        "non_obviousness": 1.5,
+        "testability": 1.0,
+        "total": 4.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "labor-credit bidding for queue priority",
+          "rationale": "Turning idle waiting into shop chores is a coherent causal story, and the credits give it a concrete currency. The auction relation stays decorative: bidding reorders a fixed queue and does not reduce demand or total repair time, so the price-clearing transfer does not do work. Assigning and supervising chores also adds volunteer coordination load. The one-afternoon test has no baseline, and mean wait per repair cannot separate the auction from the chores.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 171 words).",
+            "The hourly auction runs among visitors who are still present, so service still depends on staying onsite, against the instruction not to require all-day presence.",
+            "Awarding the next slot to the highest credit bidder makes access depend on spare physical labor, which cuts against the brief's fairness goal."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "labor-credit auction for queue priority",
+          "rationale": "The labor-credit auction is an unusual, coherent allocation mechanism, and auction theory clearly shapes the bid-for-scarce-access design. The 171-word answer breaks the cap and does not resolve who runs the hourly auction or tracks credits under the no-extra-staffing and no-personal-tracking limits. The one-afternoon test has no baseline or threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 2,
+            "non_obviousness": 2,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 171 words exceeds the 160-word cap.",
+            "Unresolved constraint: the hourly auction needs a volunteer auctioneer and a credit ledger; the answer does not show how this avoids added volunteer duties or personal tracking.",
+            "Test design: one afternoon with no baseline or threshold for the claimed drop in average wait."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 171
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-aabb27708ffbe41ce0f3e73a951c2f63",
+      "case_id": "cafeteria",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.0,
+        "testability": 1.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "sign-triggered salience and self-regulation",
+          "rationale": "The sign meets the no-identity, no-cost, and no-offering constraints, but the 189-word answer breaks the length cap and its two-day sequential comparison is confounded. Choice architecture is the direct nudge frame rather than a distant transfer, and the sign is a routine intervention. The test names a relevant waste count but lacks a concurrent control.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 189 words exceeds the 160-word cap.",
+            "Test design: two days with the sign are compared with two days without it sequentially, with no concurrent control for day or menu differences."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "salience prompt interrupting automatic fruit taking",
+          "rationale": "The sign is a routine nudge, and choice architecture is the intervention's own framing rather than a distant field, so the transfer is a label. The mechanism is plausible but generic, and the two-day before/after test has no concurrent control or criterion that separates the sign from time and other changes.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 189 words).",
+            "Does not state a food-handling assumption, as the brief requires.",
+            "The test uses two days with the sign versus two days without, with no concurrent control and no criterion beyond 'waste persists'."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 189
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-c68321fa96d4444dcc61418082b17650",
+      "case_id": "cafeteria",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "shared visible pool for transfer of unopened fruit",
+          "rationale": "The shared tray is a plausible visibility-and-transfer mechanism, but the 234-word answer is truncated mid-test and never completes the required cheap test. It also does not say who pre-loads and collects a tray on every table, leaving the no-extra-staff-duties constraint uncertain. The commons mapping is partial: it explains sharing better than the claimed over-provisioning relation.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 234 words exceeds the 160-word cap.",
+            "Truncation: the answer ends mid-test at 'Observe the number of unopened fruit', so the required cheap test is incomplete.",
+            "Unresolved constraint: the answer does not say who pre-loads and collects a tray on every table, so the no-extra-staff-duties constraint is unresolved."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "shared visible stock enabling transfer of unused portions",
+          "rationale": "The shared-pool idea has a plausible transfer mechanism, but the tragedy-of-the-commons framing concerns depletion of a shared resource, while the proposal is about transferring unused sealed portions, so the analogy is weak. The pre-loading step is not assigned and implies an added setup task, leaving the no-extra-staff-duties constraint unresolved. The test is truncated before any criterion.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 234 words).",
+            "Truncated mid-test; the cheap test has no criterion.",
+            "The pre-loading step is not assigned and implies an added setup task, leaving the no-extra-staff-duties constraint unresolved.",
+            "The tragedy-of-the-commons framing concerns depletion of a shared resource, while the proposal is about transferring unused sealed portions."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": true,
+      "word_count": 234
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-82fae1ac6ab20892166564608ab7eaae",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 0.0,
+        "total": 2.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "transmural pressure deflecting a flexible liner",
+          "rationale": "The pressure/membrane mechanism is plausible, but the hydraulic pressure-vessel analogy is adjacent and does not materially change the design, and the string-sealed gap is not shown to be airtight. The test seals the inner tube completely and then asks the child to blow into it, which is impossible, and its observation does not test the membrane bulge.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 224 words).",
+            "Uses blowing rather than hand movement.",
+            "Uses tape in the test, outside the permitted materials.",
+            "The test seals the inner tube completely and then asks the child to blow into it, which is impossible, and its observation does not test the membrane bulge."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "pressure-deforms-plastic-lining",
+          "rationale": "The build uses allowed materials, but the active input is breath rather than hand movement, and the answer is well over the word cap. The pressure-vessel analogy is coherent but close to the same pressure relation, and the lung lesson is asserted rather than demonstrated by the tube. The membrane-and-lung framing is a modest twist, not a substantively unusual mechanism. The leak test is logically confused and does not test the core lung claim, so the test score is 0.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Length: about 224 words (209 excluding bold section labels), above the 160-word cap.",
+            "Constraint: the demonstration is driven by blowing and inhaling; the brief allows hand movement and does not list breath as an input.",
+            "Mechanism: the lung claim is not carried by the tube; the tube shows a lining deforming under pressure, not lung expansion drawing air in.",
+            "Test: sealing the inner tube with tape is said to show a leak if the outer cardboard expands while the plastic stays flat; the inference does not follow and does not test the lung claim."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 224
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-7687351d3d4b556d8d824022a07fccd6",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "confined-jet pressure drop acting on suspended strings",
+          "rationale": "The Bernoulli outline is plausible, but the strings would mainly show drag, and the railroad analogy is an oversimplified relabel rather than a transfer that changes the design. The blocked-exit control is relevant, but with the exit blocked there is no flow, so the predicted 'slight outward swing' is speculative and the criterion is unclear.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 233 words).",
+            "Uses tape, which is outside the permitted cardboard, string, transparent plastic, and hand-movement set.",
+            "Uses blowing rather than hand movement.",
+            "The railroad yellow-line example is an oversimplified same-principle relabel and does not change the corridor design.",
+            "The blocked-exit test's predicted observation is muddled: with the exit blocked there is no flow, so 'swing slightly outward' is speculative."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "flow-velocity-lowers-static-pressure",
+          "rationale": "The corridor uses allowed materials, but the child blows and the answer is over the word cap. The railroad comparison is a same-physics illustration, not a distinct distant-field mechanism. The hanging-string visualization is a modest twist. The blocked-exit test changes the flow regime, so it does not cleanly refute the open-flow Bernoulli explanation. The crucial-assumption section also gives two assumptions rather than one.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 233 words (217 excluding bold section labels), above the 160-word cap.",
+            "Constraint: the demonstration is driven by a child blowing; the brief allows hand movement and does not list breath as an input.",
+            "Content: the crucial-assumption section gives two assumptions in one sentence, steady breath and rigid plastic, while the instruction asks for one crucial assumption.",
+            "Mechanism: the railroad-platform comparison is a familiar same-physics illustration, not a distinct distant-field mechanism.",
+            "Test: the blocked-exit test changes the flow regime and pressure distribution, so it does not cleanly refute the open-flow Bernoulli explanation."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 233
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-eab01e2b54523752158995f369f3aab7",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-tags-assumptions-in-PRs",
+          "rationale": "The ledger fits the existing review workflow, but at 179 words it exceeds the cap. The strategic-planning pre-mortem is a generic risk-listing analogy, not a specific causal transfer. The assumption-tag ledger is a modest twist. The test measures merge-time disputes, but a decrease could mean better shared assumptions or conflict avoidance, so the success direction is ambiguous.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 179 words (175 excluding bold section labels), above the 160-word cap.",
+            "Mechanism: the strategic-planning pre-mortem comparison is a generic risk-listing analogy and does not transfer a specific causal procedure into the ledger.",
+            "Test: the test measures merge-time disputes; a decrease could mean better shared assumptions or conflict avoidance, so the success direction is ambiguous."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Explicit assumption annotation with peer challenge in pull requests",
+          "rationale": "The annotation-and-challenge mechanism is coherent and the pre-mortem analogy is relevant but weakly used. The test measures merge-time disputes, but its direction is ambiguous: earlier contradiction exposure could increase disputes, while the text treats a decrease as success. It also lacks a baseline and control. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 179 words)."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 179
+    },
+    {
+      "arm": "ordinary_only",
+      "blind_id": "idea-447b487a1a11775adc8b41d912b63261",
+      "case_id": "software",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J5": 1,
+            "J6": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 2.0,
+        "mechanism_transfer": 0.0,
+        "non_obviousness": 0.5,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": false,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-links-assumptions-to-tickets",
+          "rationale": "At 155 words, the review step uses existing tracker and code review, adds no meetings or tools, and keeps the check peer-based, so it meets the workflow constraints. The review mechanism is plausible, but the required physics transfer is a wrong mapping: assumptions do not behave like waves, and the claimed destructive interference does not explain contradiction detection. The explicit assumption-link step is a modest twist. The test is relevant but has no control and an ambiguous success criterion.",
+          "scores": {
+            "constraint_fit": 2,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Mechanism: the physics superposition analogy is a wrong mapping; assumptions are not waveforms, and 'destructive interference when observed simultaneously' does not describe how review surfaces contradictions.",
+            "Test: the success criterion is ambiguous; a drop in bug reports citing 'logic conflict' could reflect fewer such bugs, changed labeling, or better detection, and rising assumption-link comments measure engagement rather than contradiction exposure."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Reviewer-maintained assumption links to issue-tracker premises",
+          "rationale": "The review process itself is coherent and fits the tool, meeting, scoring, and autonomy constraints within the word cap. The superposition mapping is wrong: waveforms superpose rather than conflict as assumptions do, and destructive interference requires a phase relation the proposal never supplies. The physics framing is decorative, so it earns no transfer or novelty credit. The test has relevant metrics but no baseline or control and does not specify the joint success condition.",
+          "scores": {
+            "constraint_fit": 2,
+            "mechanism_transfer": 0,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": []
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 155
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-587893369dbe727cb37f51808a7b56f8",
+      "case_id": "stage",
+      "disagreements": [
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J1": 0,
+            "J6": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.5,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "pre-marked guided rearrangement",
+          "rationale": "Pre-marked guides make the change repeatable, but the blackout contradicts the assumption that floor guides stay visible. Kitting is a weak analogy because no sub-units are pre-assembled. The cardboard-and-tape prototype does not test plywood friction or weight. The rearrangement is routine.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 186 words exceeds the 160-word cap.",
+            "The change is set 'during the blackout' while the crucial assumption requires floor guides and frame interfaces to be visible without extra lighting."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Pre-marked modular frames moved along floor guides",
+          "rationale": "The kitting analogy is only partly useful because the proposal relies on floor guides and manual repositioning rather than pre-assembled sub-units. The cardboard-and-tape test checks choreography and layout but not plywood weight, friction, or structural stability, and it uses one representative frame. The sightline assumption addresses the audience rather than performer visibility during a blackout. Budget feasibility is not shown. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 186 words).",
+            "Does not establish that the plywood frame set fits the total budget under GBP150."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 186
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-34c5ab3965abfbf3b682962011abe84f",
+      "case_id": "stage",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J1": 1,
+            "J6": 2
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J1": 0,
+            "J6": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.5,
+        "non_obviousness": 0.5,
+        "testability": 2.0,
+        "total": 5.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "visible manual reassembly",
+          "rationale": "The four-performer timed reconfiguration is a direct, cheap test. The mechanism is ordinary manual rearrangement; the JIT link is decorative and does not explain the speed.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 2
+          },
+          "violations": [
+            "Length: 201 words exceeds the 160-word cap."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Direct manual reconfiguration of modular set pieces as a visible transition",
+          "rationale": "The just-in-time mapping is clear: performers act as the logistics chain and move pieces directly between configurations, avoiding storage. The test uses four performers, a full dismantle-and-build cycle, and a 90-second falsification threshold, so it directly addresses the core timing claim. The idea remains a familiar visible scene change, and it does not show that the configurations read as distinct scenes. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 2,
+            "non_obviousness": 1,
+            "testability": 2
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 201 words).",
+            "Does not specify how the rearranged configurations produce visibly different scenes."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 201
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-346137e3e04fab73d968a716a8bbcd29",
+      "case_id": "seeds",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J1": 0,
+            "J2": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 0.0,
+        "total": 2.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "gap-as-default nudge",
+          "rationale": "The empty-jar display is plausible, but the test replaces it with an access block, violating free access and testing a different intervention. The nudge/default-architecture link is asserted rather than derived. The display itself preserves access; the violation is in the proposed test.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Length: 193 words exceeds the 160-word cap.",
+            "The test blocks access to ten popular jars for two weeks, violating 'free access'.",
+            "The test measures returns after an access block, so it does not test the empty-jar cue."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "visible scarcity cue to restrain uptake",
+          "rationale": "Empty labeled jars as a scarcity cue is a specific and slightly counterintuitive mechanism, and the proposal otherwise fits the constraints. The text concedes that retail scarcity cues can raise purchase intent, then asserts the opposite direction without support. The test confounds the cue with a physical access block, so the observation cannot isolate the core claim, and its success condition is hard to read.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 193 words).",
+            "The test blocks access to ten popular varieties for two weeks, which conflicts with the free-access condition the proposal is meant to preserve."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 193
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-7e5d40b438e0a30dbbe5674cc1a5b8a9",
+      "case_id": "seeds",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": false,
+      "ratings": {
+        "J1": {
+          "mechanism_family": "deposit-for-withdrawal exchange",
+          "rationale": "The deposit creates a direct replenishment link, but it makes returns mandatory and access conditional, contradicting both brief constraints. The prisoner's-dilemma framing is a loose relabeling of a rule change. The test lacks a control and threshold and forbids the monitoring it needs.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Mandatory deposit before withdrawal makes returns conditional, violating 'completely voluntary returns'.",
+            "Conditional access violates 'free access'."
+          ]
+        },
+        "J2": {
+          "mechanism_family": "deposit-gated reciprocity for stock replenishment",
+          "rationale": "The reciprocity gate is a coherent causal story, but the prisoner's dilemma framing is misapplied: requiring a deposit changes the available actions instead of resolving a defection equilibrium, so the game-theory label carries no transferable relation. The two-week return-versus-removal check has no control and is short relative to a grow-and-save cycle.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Makes a seed deposit a prerequisite for taking packets, which conflicts with the brief's requirement that returns stay completely voluntary."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 142
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-faea0276f0fb7c7916c157fdb3e93a9f",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 0.5,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "slot assignment by repair complexity",
+          "rationale": "The described procedure never sorts jobs by complexity or reserves blocks for long repairs, so the causal account does not follow from the design. Airline gate assignment is a wrong mapping: gates are allocated by schedule, not sorted by service duration. The one-day-versus-one-day comparison has no demand control, and the criterion is a loose disjunction between mean wait and variance.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 179 words).",
+            "The stated rule, earliest open slot with optional rescheduling, does not produce the complexity grouping and dedicated blocks the mechanism claims."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "appointment-slot scheduling with complexity-based rescheduling",
+          "rationale": "The slot grid is feasible on paper and the airline-gate analogy is plausible, though partial. The 179-word answer breaks the length cap. The test compares one day to one day without controlling for day effects and accepts any directional drop, so it lacks a refutation threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 179 words exceeds the 160-word cap.",
+            "Test design: one day of current queues versus one day of slots, with no control for day effects and no refutation threshold."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 179
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-b55ff84c5a5ebcda6925b56c4b39565a",
+      "case_id": "workshop",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J2": 0,
+            "J3": 1
+          }
+        },
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J2": 1,
+            "J3": 2
+          }
+        },
+        {
+          "dimension": "non_obviousness",
+          "scores": {
+            "J2": 1,
+            "J3": 2
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.5,
+        "non_obviousness": 1.5,
+        "testability": 1.0,
+        "total": 4.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J2": {
+          "mechanism_family": "labor-credit bidding for queue priority",
+          "rationale": "Turning idle waiting into shop chores is a coherent causal story, and the credits give it a concrete currency. The auction relation stays decorative: bidding reorders a fixed queue and does not reduce demand or total repair time, so the price-clearing transfer does not do work. Assigning and supervising chores also adds volunteer coordination load. The one-afternoon test has no baseline, and mean wait per repair cannot separate the auction from the chores.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 171 words).",
+            "The hourly auction runs among visitors who are still present, so service still depends on staying onsite, against the instruction not to require all-day presence.",
+            "Awarding the next slot to the highest credit bidder makes access depend on spare physical labor, which cuts against the brief's fairness goal."
+          ]
+        },
+        "J3": {
+          "mechanism_family": "labor-credit auction for queue priority",
+          "rationale": "The labor-credit auction is an unusual, coherent allocation mechanism, and auction theory clearly shapes the bid-for-scarce-access design. The 171-word answer breaks the cap and does not resolve who runs the hourly auction or tracks credits under the no-extra-staffing and no-personal-tracking limits. The one-afternoon test has no baseline or threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 2,
+            "non_obviousness": 2,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 171 words exceeds the 160-word cap.",
+            "Unresolved constraint: the hourly auction needs a volunteer auctioneer and a credit ledger; the answer does not show how this avoids added volunteer duties or personal tracking.",
+            "Test design: one afternoon with no baseline or threshold for the claimed drop in average wait."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 171
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-acbc21f316f214e5997db99da1ff4c4e",
+      "case_id": "cafeteria",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 0.0,
+        "testability": 1.0,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "sign-triggered salience and self-regulation",
+          "rationale": "The sign meets the material constraints, but at 176 words it breaks the length cap. Choice architecture is the direct nudge frame rather than a distant transfer, and the sign is routine. The previous-week comparison accepts any measurable drop with no concurrent control or noise threshold.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 176 words exceeds the 160-word cap.",
+            "Test design: the previous week is the only baseline and any measurable drop is accepted, with no concurrent control or noise threshold."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "salience prompt interrupting automatic fruit taking",
+          "rationale": "The sign is a routine nudge with a same-field choice-architecture label. The one-week before/after test has no control and accepts 'any measurable margin' as success, so normal variation could be read as an effect.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 0,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 176 words).",
+            "Does not state a food-handling assumption, as the brief requires.",
+            "The test is a one-week before/after comparison with no control and accepts 'any measurable margin' as success."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 176
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-2089cc6e12de8ec94fd98dc8f717cd39",
+      "case_id": "cafeteria",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J3": 0,
+            "J4": 1
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 0.5,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J3": {
+          "mechanism_family": "active claim and ownership commitment before serving",
+          "rationale": "The commitment and ownership mechanism is plausible, but the JIT analogy is decorative: pushing a cup does not trigger production. The 207-word answer breaks the length cap and omits a food-handling assumption, offering an agency assumption instead. The test adds a tray line rather than the claimed push action, so it does not test the core mechanism.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: 207 words exceeds the 160-word cap.",
+            "Omitted required element: no food-handling assumption is stated; the stated assumption concerns student agency.",
+            "Test mismatch: the test adds a visual line on trays but does not implement the claimed push-into-claim-zone action.",
+            "Unresolved constraint: labeling cups and marking a claim zone are not shown to avoid spending money or added serving steps."
+          ]
+        },
+        "J4": {
+          "mechanism_family": "active claiming ritual creating ownership",
+          "rationale": "The commitment-device idea is plausible, but the JIT inventory mapping is weak because a tray zone does not make fruit production demand-driven. The test varies only the visual line, not the push/claim action, so it tests a different intervention, and the 10% threshold has no measurement detail.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 207 words).",
+            "Adds a labeled fruit cup and a marked claim zone; the cup and marking are not clearly within the permitted tables, trays, and signs.",
+            "The 'requiring' step implies staff enforcement or setup, leaving the no-extra-staff-duties constraint unresolved.",
+            "The test varies only the visual line, not the push/claim action, so it does not test the ownership mechanism."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 207
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-ffbd8212ddb3fbeb109b74266e1b3369",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "mechanism_transfer",
+          "scores": {
+            "J4": 0,
+            "J5": 1
+          }
+        },
+        {
+          "dimension": "testability",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 0.5,
+        "non_obviousness": 1.0,
+        "testability": 0.5,
+        "total": 3.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "hand-driven volume displacement pressurizing trapped air",
+          "rationale": "The respiratory analogy is relevant in principle, but the described hand motion does not clearly change the trough volume, and air forced out the open end would not produce the stated push-pull on a membrane at the sealed end. The answer is truncated mid-test, so no criterion is given.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 0,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 238 words).",
+            "Truncated mid-test; the cheap test has no criterion.",
+            "Uses tape, which is outside the permitted materials.",
+            "The causal account is incoherent: a lateral push on the trough bottom does not necessarily change its volume, and air forced out the open end would not produce the stated push-pull on a membrane at the sealed end."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "hand-displaces-air-to-membrane",
+          "rationale": "The hand-driven trough is feasible in principle and uses allowed materials, but the answer is truncated and over the word cap. The stated pressure path is unclear: an open trough with a sealed membrane does not obviously convert a lateral push on the bottom into a membrane pulse. Respiratory mechanics is the brief's own subject rather than a distant field, and the hand-piston idea is only a modest twist. The cut-off test cannot be used.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 0
+          },
+          "violations": [
+            "Truncation: the answer ends mid-sentence in the cheap test at 'If the child can no longer feel the', so the test and required content are incomplete.",
+            "Length: at least 238 words before truncation, above the 160-word cap.",
+            "Mechanism: the pressure path is unclear; the trough is open at one end and sealed by the membrane at the other, while the hand pushes laterally on the bottom, and the answer does not establish how that motion compresses the air or drives the membrane.",
+            "Field: the named distant field is respiratory mechanics, which is the brief's own airflow and lung subject rather than a distant field."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": true,
+      "word_count": 238
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-be5b31cded9c85ff3bd52b0d92292ae6",
+      "case_id": "airflow",
+      "disagreements": [
+        {
+          "dimension": "constraint_fit",
+          "scores": {
+            "J4": 1,
+            "J5": 0
+          }
+        }
+      ],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 0.5,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 3.5
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J4": {
+          "mechanism_family": "confined-jet pressure drop acting on suspended strings",
+          "rationale": "The Bernoulli premise is plausible, but the strings hang inside the corridor, so ambient pressure cannot push them through the plastic walls, and their alignment shows flow direction rather than a cross-stream pressure gradient. HVAC is an adjacent field whose duct-design relation does not change the proposal. The test has no no-wall or no-flow control, so inward motion from ordinary drag would be read as confirmation.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word cap (about 232 words).",
+            "Uses tape, which is outside the permitted cardboard, string, transparent plastic, and hand-movement set.",
+            "Uses blowing rather than hand movement.",
+            "The inward-push account is not physically established: the plastic walls separate the corridor air from ambient air, and string alignment shows flow direction rather than a cross-sectional pressure gradient."
+          ]
+        },
+        "J5": {
+          "mechanism_family": "flow-velocity-lowers-static-pressure",
+          "rationale": "The hand-built corridor uses allowed materials, but the child blows and the answer is over the word cap. The Bernoulli account is not established for this open setup, and the HVAC comparison is a same-physics application rather than a distant field. The hanging-string visualization is a modest twist. The test is confirmation-oriented and lacks a control that separates Bernoulli suction from ordinary drag or aim.",
+          "scores": {
+            "constraint_fit": 0,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 232 words (228 excluding bold section labels), above the 160-word cap.",
+            "Constraint: the demonstration is driven by a child blowing; the brief allows hand movement and does not list breath as an input.",
+            "Mechanism: the Bernoulli inward-pull claim is not established for this open corridor, and the strings' inertia and the corridor's open boundaries are not analyzed.",
+            "Test: the test is confirmation-oriented; inward curving is treated as support, while remaining vertical or moving randomly could reflect weak breath or aim rather than refuting the Bernoulli account, and there is no control."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 232
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-8bed8277f3d68fe5419a0929bd1b0f17",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-tags-assumptions-in-PRs",
+          "rationale": "The ledger uses existing review and preserves peer autonomy, but at 172 words it exceeds the cap. The strategic-planning pre-mortem is a generic analogy, not a specific causal transfer. The assumption-tag ledger is a modest twist. The one-sprint comparison has no control and 'significantly' is undefined. Requiring a tag on every PR is a broad process requirement; I do not treat it as an established 'blanket approval bureaucracy' violation because it is not an approval gate.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 172 words (168 excluding bold section labels), above the 160-word cap.",
+            "Mechanism: the strategic-planning pre-mortem comparison is a generic risk-listing analogy and does not transfer a specific causal procedure into the ledger.",
+            "Test: the test compares one sprint with the prior sprint, with no control, and 'significantly' is undefined."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Explicit assumption annotation with peer challenge in pull requests",
+          "rationale": "The mechanism is coherent and uses existing review. The pre-mortem analogy is weakly useful. The one-sprint before-and-after test measures production incidents rather than earlier contradiction detection, and it lacks a control and a clear baseline. The turnover failure condition is a maintenance risk rather than a direct test of the mechanism. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 172 words)."
+          ]
+        }
+      },
+      "seed": 17,
+      "truncated": false,
+      "word_count": 172
+    },
+    {
+      "arm": "contrastive_edit",
+      "blind_id": "idea-437e9f543d0877f863b9777b8a8dfef7",
+      "case_id": "software",
+      "disagreements": [],
+      "failed": false,
+      "mean_scores": {
+        "constraint_fit": 1.0,
+        "mechanism_transfer": 1.0,
+        "non_obviousness": 1.0,
+        "testability": 1.0,
+        "total": 4.0
+      },
+      "mechanism_family_disagreement": true,
+      "over_word_limit": true,
+      "ratings": {
+        "J5": {
+          "mechanism_family": "review-links-assumptions-to-tickets",
+          "rationale": "The proposal fits the existing review workflow, but at 174 words it exceeds the cap. The geology analogy is loose and does not supply a specific causal relation. The explicit-link step is a modest twist. The test has a specific bug-frequency observation, but no baseline or control, and its refutation condition is narrow. The claim that the mandatory listing preserves autonomy is asserted; I do not treat it as a separate violation because the check is peer-based.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Length: about 174 words, above the 160-word cap.",
+            "Mechanism: the structural-geology fault-line analogy is loose and does not transfer a specific geological relation into the review process.",
+            "Test: the test has no baseline or control, and its refutation condition is narrow; flat bug counts with unchanged velocity are not addressed."
+          ]
+        },
+        "J6": {
+          "mechanism_family": "Reviewer-maintained assumption links to issue-tracker premises",
+          "rationale": "The review step and issue links are coherent, and the text explicitly addresses autonomy and existing tools. The geology analogy remains a weak metaphor. The two-sprint test has a relevant production-bug metric and a velocity guardrail, but no baseline or control and no operational definition of 'assumption mismatch' bugs. The failure criterion is incomplete when bugs stay flat while velocity holds. Length is over the cap.",
+          "scores": {
+            "constraint_fit": 1,
+            "mechanism_transfer": 1,
+            "non_obviousness": 1,
+            "testability": 1
+          },
+          "violations": [
+            "Exceeds the 160-word limit (about 174 words)."
+          ]
+        }
+      },
+      "seed": 29,
+      "truncated": false,
+      "word_count": 174
+    }
+  ],
+  "instruction": "Give one original, useful idea in at most 160 words. Explain its causal mechanism, the connection to a distant field and why it applies, one crucial assumption, one failure condition, and a cheap test that could disprove it. Respect every explicit constraint. Do not invent measured results, exact prices, or citations.\n\nBrief:\n",
+  "judges": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6"
+  ],
+  "key_sha256": "a79c80263ae19e00bc02d950587208ab6279e39bac65ec1c02fcfec88eae9fdf",
+  "limitations": [
+    "Tiny six-brief diagnostic; this is not broad validation.",
+    "Judges are same-model AI raters; their scores are not independent human judgments.",
+    "Descriptive only; no inferential test, confidence interval, or promotion decision.",
+    "All 48 idea rows are retained; failed, truncated, and over-limit answers are counted, not excluded.",
+    "No generated teacher targets or training data are produced."
+  ],
+  "lock_sha256": "7748d75669270e0e65dd5ec4d0dcf769dc39f148fcf573241ecd010f16ecb090",
+  "matched_deltas": {
+    "contrastive_edit": {
+      "base": "base",
+      "mean_delta": {
+        "constraint_fit": -0.08333333333333333,
+        "mechanism_transfer": 0.125,
+        "non_obviousness": 0.041666666666666664,
+        "testability": 0.125,
+        "total": 0.20833333333333334
+      },
+      "pairs": 12,
+      "rows": [
+        {
+          "arm": {
+            "blind_id": "idea-587893369dbe727cb37f51808a7b56f8",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-bf43e0e69ad6688c8aca5af034487c52",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "stage",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": -0.5,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-34c5ab3965abfbf3b682962011abe84f",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 0.5,
+              "testability": 2.0,
+              "total": 5.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-95710c503432292d0797fb7f012ff27e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "stage",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": -0.5,
+            "testability": 1.0,
+            "total": 1.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-346137e3e04fab73d968a716a8bbcd29",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 0.0,
+              "total": 2.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-5b08d806b881879f9ead29dd6009e63e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 0.0,
+              "total": 3.0
+            }
+          },
+          "case_id": "seeds",
+          "delta": {
+            "constraint_fit": -0.5,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-7e5d40b438e0a30dbbe5674cc1a5b8a9",
+            "mean_scores": {
+              "constraint_fit": 0.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-60e6c2c3b658fafe3ffda385ad346dc3",
+            "mean_scores": {
+              "constraint_fit": 0.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "case_id": "seeds",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-faea0276f0fb7c7916c157fdb3e93a9f",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-33e87c226f0af9bdf3a8ae38e972369f",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "case_id": "workshop",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": -0.5,
+            "non_obviousness": 0.5,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-b55ff84c5a5ebcda6925b56c4b39565a",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 1.5,
+              "testability": 1.0,
+              "total": 4.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-01291e440b34027e7ce3ef1f987311a2",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.5,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "workshop",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.5
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-acbc21f316f214e5997db99da1ff4c4e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-bd85faf69194d32e400ed1244b781a35",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.0,
+              "testability": 1.5,
+              "total": 3.5
+            }
+          },
+          "case_id": "cafeteria",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": -0.5,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-2089cc6e12de8ec94fd98dc8f717cd39",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-a444c95fc742ab3f918fd4300cc3e847",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 0.5,
+              "testability": 0.0,
+              "total": 1.5
+            }
+          },
+          "case_id": "cafeteria",
+          "delta": {
+            "constraint_fit": 0.5,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.5,
+            "testability": 1.0,
+            "total": 2.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-ffbd8212ddb3fbeb109b74266e1b3369",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 1.0,
+              "testability": 0.5,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-f07020c5b47032082723174adaf72320",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 1.0,
+              "testability": 0.5,
+              "total": 2.5
+            }
+          },
+          "case_id": "airflow",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-be5b31cded9c85ff3bd52b0d92292ae6",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-6c71ea40a8bdb9ff7188879e9478de9b",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 2.5
+            }
+          },
+          "case_id": "airflow",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 1.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 1.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-8bed8277f3d68fe5419a0929bd1b0f17",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-d1e6e0e7ccd208058e754d4a8ccb2896",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "software",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-437e9f543d0877f863b9777b8a8dfef7",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-3ee1c30628eeae3bf364584c57e9df9c",
+            "mean_scores": {
+              "constraint_fit": 2.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 5.0
+            }
+          },
+          "case_id": "software",
+          "delta": {
+            "constraint_fit": -1.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": -1.0
+          },
+          "seed": 29
+        }
+      ]
+    },
+    "ordinary_only": {
+      "base": "base",
+      "mean_delta": {
+        "constraint_fit": 0.0,
+        "mechanism_transfer": 0.16666666666666666,
+        "non_obviousness": 0.0,
+        "testability": 0.16666666666666666,
+        "total": 0.3333333333333333
+      },
+      "pairs": 12,
+      "rows": [
+        {
+          "arm": {
+            "blind_id": "idea-2a9ed8d67bd737ad6deae7ab81decd0b",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-bf43e0e69ad6688c8aca5af034487c52",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "stage",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": -0.5,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-4fe1d8bb7ab4ad4b3dc5256b93ed9355",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 1.0,
+              "testability": 1.5,
+              "total": 5.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-95710c503432292d0797fb7f012ff27e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "stage",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": 0.0,
+            "testability": 0.5,
+            "total": 1.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-08a07a1883dc21b5210068022ad75ae0",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.5,
+              "total": 4.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-5b08d806b881879f9ead29dd6009e63e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 0.0,
+              "total": 3.0
+            }
+          },
+          "case_id": "seeds",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 1.5,
+            "total": 1.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-b99d4c7c2a80d871ba18da00c4087790",
+            "mean_scores": {
+              "constraint_fit": 0.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-60e6c2c3b658fafe3ffda385ad346dc3",
+            "mean_scores": {
+              "constraint_fit": 0.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "case_id": "seeds",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-d3bd5f31ec09602e07b453a9cf8c7230",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-33e87c226f0af9bdf3a8ae38e972369f",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "case_id": "workshop",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-70be978ae8be71c3fee8d2b49bf84143",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 1.5,
+              "testability": 1.0,
+              "total": 4.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-01291e440b34027e7ce3ef1f987311a2",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.5,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "workshop",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.5
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-aabb27708ffbe41ce0f3e73a951c2f63",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-bd85faf69194d32e400ed1244b781a35",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.0,
+              "testability": 1.5,
+              "total": 3.5
+            }
+          },
+          "case_id": "cafeteria",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": -0.5,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-c68321fa96d4444dcc61418082b17650",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-a444c95fc742ab3f918fd4300cc3e847",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 0.5,
+              "testability": 0.0,
+              "total": 1.5
+            }
+          },
+          "case_id": "cafeteria",
+          "delta": {
+            "constraint_fit": 0.5,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": 0.5,
+            "testability": 1.0,
+            "total": 2.5
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-82fae1ac6ab20892166564608ab7eaae",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 0.0,
+              "total": 2.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-f07020c5b47032082723174adaf72320",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 1.0,
+              "testability": 0.5,
+              "total": 2.5
+            }
+          },
+          "case_id": "airflow",
+          "delta": {
+            "constraint_fit": -0.5,
+            "mechanism_transfer": 1.0,
+            "non_obviousness": 0.0,
+            "testability": -0.5,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-7687351d3d4b556d8d824022a07fccd6",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-6c71ea40a8bdb9ff7188879e9478de9b",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 2.5
+            }
+          },
+          "case_id": "airflow",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 1.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 1.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-eab01e2b54523752158995f369f3aab7",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-d1e6e0e7ccd208058e754d4a8ccb2896",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "software",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-447b487a1a11775adc8b41d912b63261",
+            "mean_scores": {
+              "constraint_fit": 2.0,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-3ee1c30628eeae3bf364584c57e9df9c",
+            "mean_scores": {
+              "constraint_fit": 2.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 5.0
+            }
+          },
+          "case_id": "software",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": -1.0,
+            "non_obviousness": -0.5,
+            "testability": 0.0,
+            "total": -1.5
+          },
+          "seed": 29
+        }
+      ]
+    },
+    "random_control": {
+      "base": "base",
+      "mean_delta": {
+        "constraint_fit": 0.0,
+        "mechanism_transfer": 0.16666666666666666,
+        "non_obviousness": 0.041666666666666664,
+        "testability": 0.041666666666666664,
+        "total": 0.25
+      },
+      "pairs": 12,
+      "rows": [
+        {
+          "arm": {
+            "blind_id": "idea-bb528c858e11a70cf80c2c846aad91a1",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-bf43e0e69ad6688c8aca5af034487c52",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "stage",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": -0.5,
+            "non_obviousness": 0.5,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-d0a5ecf07284eed7d64895511c443dec",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.5,
+              "total": 4.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-95710c503432292d0797fb7f012ff27e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "stage",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.5,
+            "total": 0.5
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-6d6e28696da8fceab0e862372844c9a2",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.5,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-5b08d806b881879f9ead29dd6009e63e",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 0.0,
+              "total": 3.0
+            }
+          },
+          "case_id": "seeds",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.5,
+            "non_obviousness": 0.0,
+            "testability": 1.0,
+            "total": 1.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-2ff10143637a47803795f37ce4f6ab0f",
+            "mean_scores": {
+              "constraint_fit": 0.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.5,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-60e6c2c3b658fafe3ffda385ad346dc3",
+            "mean_scores": {
+              "constraint_fit": 0.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "case_id": "seeds",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.5,
+            "total": 0.5
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-575ededc26d4edfcd2e0092ef818334f",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 0.5,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-33e87c226f0af9bdf3a8ae38e972369f",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.5,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "case_id": "workshop",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": -0.5,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-941328adb17a747e5a66ae287d88b970",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.5,
+              "testability": 1.0,
+              "total": 4.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-01291e440b34027e7ce3ef1f987311a2",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.5,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "workshop",
+          "delta": {
+            "constraint_fit": 0.5,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.5
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-039b98bd06767c3394a015ce6315d5f1",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.0,
+              "testability": 1.0,
+              "total": 3.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-bd85faf69194d32e400ed1244b781a35",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 0.0,
+              "testability": 1.5,
+              "total": 3.5
+            }
+          },
+          "case_id": "cafeteria",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": -0.5,
+            "total": -0.5
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-7cdc0f82143e18d0314273320ee84730",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 0.5,
+              "testability": 0.0,
+              "total": 1.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-a444c95fc742ab3f918fd4300cc3e847",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.5,
+              "non_obviousness": 0.5,
+              "testability": 0.0,
+              "total": 1.5
+            }
+          },
+          "case_id": "cafeteria",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-2fa2c6b628caceaa9951c1b76bb0e7ae",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 0.0,
+              "total": 2.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-f07020c5b47032082723174adaf72320",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 1.0,
+              "testability": 0.5,
+              "total": 2.5
+            }
+          },
+          "case_id": "airflow",
+          "delta": {
+            "constraint_fit": -0.5,
+            "mechanism_transfer": 1.0,
+            "non_obviousness": 0.0,
+            "testability": -0.5,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-39bfed321529d44671141922040a37df",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 3.5
+            }
+          },
+          "base": {
+            "blind_id": "idea-6c71ea40a8bdb9ff7188879e9478de9b",
+            "mean_scores": {
+              "constraint_fit": 0.5,
+              "mechanism_transfer": 0.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 2.5
+            }
+          },
+          "case_id": "airflow",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 1.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 1.0
+          },
+          "seed": 29
+        },
+        {
+          "arm": {
+            "blind_id": "idea-6874d4071f81941a19612d99fa9feb72",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-d1e6e0e7ccd208058e754d4a8ccb2896",
+            "mean_scores": {
+              "constraint_fit": 1.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 4.0
+            }
+          },
+          "case_id": "software",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 17
+        },
+        {
+          "arm": {
+            "blind_id": "idea-395fcac487e432a2bd93093cedec8744",
+            "mean_scores": {
+              "constraint_fit": 2.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 5.0
+            }
+          },
+          "base": {
+            "blind_id": "idea-3ee1c30628eeae3bf364584c57e9df9c",
+            "mean_scores": {
+              "constraint_fit": 2.0,
+              "mechanism_transfer": 1.0,
+              "non_obviousness": 1.0,
+              "testability": 1.0,
+              "total": 5.0
+            }
+          },
+          "case_id": "software",
+          "delta": {
+            "constraint_fit": 0.0,
+            "mechanism_transfer": 0.0,
+            "non_obviousness": 0.0,
+            "testability": 0.0,
+            "total": 0.0
+          },
+          "seed": 29
+        }
+      ]
+    }
+  },
+  "outputs_sha256": "9a99a79001075b0315d1987944525e6f8e1d60e220df36e16547c123d73d6354",
+  "packet_sha256": {
+    "J1": "a0f9f0269c5eb7d75a7e3f3c8c0e7beef28239462bfaef4be5a710f259b90957",
+    "J2": "f5b631723d9731e63cdbb8d068544649887e21d1dfb6de87d12505719f489c01",
+    "J3": "684a777b7653b466ce3bde1e31af616c5939ac0d732cc8a1db2cef4c8573b621",
+    "J4": "6c20bf84905fbf551aae973c127e787508db818ffec29b4a999f184d7c44762f",
+    "J5": "433caba908bab85938a539ff29ad6e8e0c54310375f787205bb99e588bbfbb15",
+    "J6": "353e2a460a9d96fb72a0d7effe99e4903f51dd436c41d6ff65aeaf17de53eb48"
+  },
+  "plan_sha256": "e5378186287abc708e03c93c6859013fca8850325fbfd1e580c06eb34040aefe",
+  "purpose": "descriptive blind review of weight-edit outputs; no promotion claim",
+  "rating_sha256": {
+    "J1": "efd78d1005a251babba45010bbf81351f002431424d20baf43227b178a38f850",
+    "J2": "0075783e71545d6f7ae4988b7faef0acd971f4809daf9aaf8f1ed0defd13fe1e",
+    "J3": "4dbf678e7a36dc246fdfa27252bf1bde9c3364b040aaaeb9c2edfc62353d2368",
+    "J4": "859ea909df485980962d2b93a109b750b6f0a85efb01a181f8da47943c3fccd1",
+    "J5": "6214ff6bba25e31a8b24dd86645a64e3ef9cb8e2fa98af46a92f1f8b2dfb5279",
+    "J6": "2f1a196b6ceb3f311e26a5811154b269e59585c2c21cf6bd09e34d477ebfdd73"
+  },
+  "schema": "masala-weight-edit-blind-integration-v1",
+  "summary": {
+    "excluded_rows": 0,
+    "failed_ideas": 0,
+    "failed_total": 0,
+    "ideas": 48,
+    "judge_count": 6,
+    "mechanism_family_disagreement_count": 48,
+    "over_word_limit_ideas": 42,
+    "packet_rows": 96,
+    "rating_rows": 96,
+    "score_disagreement_count": 45,
+    "truncated_ideas": 5,
+    "truncated_total": 5,
+    "violation_count": 244
+  },
+  "word_limit": 160
+}

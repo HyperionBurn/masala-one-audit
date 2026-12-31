@@ -1,0 +1,9 @@
+{
+  "theta-check-samples.json": "bc20b63d9d1303b85b622c7fb008573d363e216db09c405e98ae31bd9d619921",
+  "theta-check-receipt.json": "4645b60d405cc74801163d00743897e4508c81989a359a47630d5e7ec80332ee",
+  "s2-receipt.json": "6526e8d71a31467382859a03904494f8333b0a0ecb4d78dfef54c229dbabc1fc",
+  "modal-s1-receipt.json": "ffd015b6af417d6f594421843af1f57a789a5a7cfd311e7a34eba51fd4346a32",
+  "prereg.draft.before-dev1.json": "7b5804303e3fa788230f2ef155d505f82e46590fc01c417d36b31a88ca2bf512",
+  "weight-edit-comparison.json": "2981e9afcfed85d05786cbfb63b108a73eb6ce9374e77a69dbfc89ec093cdb0f",
+  "weight-edit-patch-manifest.json": "33cd4987b6c01fe4c075467758acd3a22e14d5581ffe5039dbe609510b0c990a"
+}

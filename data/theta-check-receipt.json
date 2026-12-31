@@ -1,0 +1,267 @@
+{
+  "bundle_source_id": "9e996193b1b27967c9b7313ccc5d9d3a404ed33bc243fdfba53bf065f9685964",
+  "grids": {
+    "chat": {
+      "0.8": {
+        "passed": 20,
+        "per_family": {
+          "local_routing": {
+            "passed": 6,
+            "rate": 0.1875,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 14,
+            "rate": 0.4375,
+            "total": 32
+          }
+        },
+        "rate": 0.3125,
+        "total": 64
+      },
+      "0.85": {
+        "passed": 19,
+        "per_family": {
+          "local_routing": {
+            "passed": 5,
+            "rate": 0.15625,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 14,
+            "rate": 0.4375,
+            "total": 32
+          }
+        },
+        "rate": 0.296875,
+        "total": 64
+      },
+      "0.9": {
+        "passed": 19,
+        "per_family": {
+          "local_routing": {
+            "passed": 5,
+            "rate": 0.15625,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 14,
+            "rate": 0.4375,
+            "total": 32
+          }
+        },
+        "rate": 0.296875,
+        "total": 64
+      },
+      "0.95": {
+        "passed": 19,
+        "per_family": {
+          "local_routing": {
+            "passed": 5,
+            "rate": 0.15625,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 14,
+            "rate": 0.4375,
+            "total": 32
+          }
+        },
+        "rate": 0.296875,
+        "total": 64
+      },
+      "1.0": {
+        "passed": 15,
+        "per_family": {
+          "local_routing": {
+            "passed": 5,
+            "rate": 0.15625,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 10,
+            "rate": 0.3125,
+            "total": 32
+          }
+        },
+        "rate": 0.234375,
+        "total": 64
+      }
+    },
+    "raw": {
+      "0.8": {
+        "passed": 1,
+        "per_family": {
+          "local_routing": {
+            "passed": 1,
+            "rate": 0.03125,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          }
+        },
+        "rate": 0.015625,
+        "total": 64
+      },
+      "0.85": {
+        "passed": 0,
+        "per_family": {
+          "local_routing": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          }
+        },
+        "rate": 0.0,
+        "total": 64
+      },
+      "0.9": {
+        "passed": 0,
+        "per_family": {
+          "local_routing": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          }
+        },
+        "rate": 0.0,
+        "total": 64
+      },
+      "0.95": {
+        "passed": 0,
+        "per_family": {
+          "local_routing": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          }
+        },
+        "rate": 0.0,
+        "total": 64
+      },
+      "1.0": {
+        "passed": 0,
+        "per_family": {
+          "local_routing": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          },
+          "perishable_inventory": {
+            "passed": 0,
+            "rate": 0.0,
+            "total": 32
+          }
+        },
+        "rate": 0.0,
+        "total": 64
+      }
+    }
+  },
+  "model_revisions": {
+    "bf16": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "fp8": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+  },
+  "passed": true,
+  "previous_s2_receipt_sha256": "c64cc1d9d14178d33d2b8c5afc23b9937b41293c82bb3550f53831b80f434275",
+  "rehearsal": false,
+  "responder_max_tokens": 1536,
+  "samples": {
+    "count": 128,
+    "sha256": "bc20b63d9d1303b85b622c7fb008573d363e216db09c405e98ae31bd9d619921"
+  },
+  "schema": "masala-v06-theta-check-receipt-v1",
+  "seconds": 113.125,
+  "stop_reason": null,
+  "summaries": {
+    "chat": {
+      "categories": {
+        "below_theta_1.0": 9,
+        "compile_failed": 39,
+        "passed": 15,
+        "violation": 1
+      },
+      "finish_length_count": 0,
+      "output_tokens_max": 951,
+      "output_tokens_mean": 459.53125,
+      "per_family": {
+        "local_routing": {
+          "below_theta_1.0": 4,
+          "compile_failed": 22,
+          "passed": 5,
+          "violation": 1
+        },
+        "perishable_inventory": {
+          "below_theta_1.0": 5,
+          "compile_failed": 17,
+          "passed": 10
+        }
+      },
+      "samples": 64
+    },
+    "raw": {
+      "categories": {
+        "below_theta_1.0": 1,
+        "compile_failed": 3,
+        "parse_failed": 58,
+        "violation": 2
+      },
+      "finish_length_count": 41,
+      "output_tokens_max": 1536,
+      "output_tokens_mean": 1155.578125,
+      "per_family": {
+        "local_routing": {
+          "below_theta_1.0": 1,
+          "compile_failed": 2,
+          "parse_failed": 28,
+          "violation": 1
+        },
+        "perishable_inventory": {
+          "compile_failed": 1,
+          "parse_failed": 30,
+          "violation": 1
+        }
+      },
+      "samples": 64
+    }
+  },
+  "tasks": [
+    {
+      "family": "local_routing",
+      "task_id": "inv2-dev-local_routing-00000-dca0a0f19e"
+    },
+    {
+      "family": "local_routing",
+      "task_id": "inv2-dev-local_routing-00002-19f23b2008"
+    },
+    {
+      "family": "perishable_inventory",
+      "task_id": "inv2-dev-perishable_inventory-00001-861c2fb461"
+    },
+    {
+      "family": "perishable_inventory",
+      "task_id": "inv2-dev-perishable_inventory-00003-fab6f55e97"
+    }
+  ],
+  "theta": 1.0,
+  "theta_samples_per_task": 16,
+  "vllm_mode": "cudagraph"
+}

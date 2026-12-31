@@ -1,0 +1,206 @@
+{
+  "checks": {
+    "driver": {
+      "major": 620,
+      "passed": true,
+      "version": "620.70.06"
+    },
+    "fla_gate": {
+      "chosen_kernels": "fla",
+      "finite": true,
+      "fla_resolution": {
+        "causal_conv1d_fn": {
+          "implementation": "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+          "is_torch_fallback": true,
+          "module": "transformers.models.qwen3_5.modeling_qwen3_5"
+        },
+        "causal_conv1d_update": {
+          "implementation": "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+          "is_torch_fallback": true,
+          "module": "transformers.models.qwen3_5.modeling_qwen3_5"
+        },
+        "torch_chunk_gated_delta_rule": {
+          "implementation": "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+          "is_torch_fallback": false,
+          "module": "fla.ops.gated_delta_rule.chunk"
+        },
+        "torch_recurrent_gated_delta_rule": {
+          "implementation": "fla.ops.gated_delta_rule.fused_recurrent.fused_recurrent_gated_delta_rule",
+          "is_torch_fallback": false,
+          "module": "fla.ops.gated_delta_rule.fused_recurrent"
+        }
+      },
+      "fla_resolved": true,
+      "gate_numerics_passed": true,
+      "grad_cosine": 0.9955283366438784,
+      "grad_relative_norm_diff": 7.558550564487579e-05,
+      "numerics_passed": true,
+      "passed": true,
+      "selected_logprob_max_abs_diff": 0.19425714015960693,
+      "selected_logprob_mean_abs_diff": 0.014887878526288624,
+      "thresholds": {
+        "grad_cosine": 0.99,
+        "grad_relnorm": 0.05,
+        "max_logprob": 0.25,
+        "mean_logprob": 0.02
+      },
+      "torch_reference_finite": true
+    },
+    "gpu": {
+      "cc": "9.0",
+      "name": "NVIDIA H200",
+      "passed": true
+    },
+    "gradient_flow": {
+      "adapter_tensors": 800,
+      "cycles": [
+        {
+          "cycle": 0,
+          "loss": -0.045599281787872314,
+          "nonzero": 400
+        },
+        {
+          "cycle": 1,
+          "loss": -0.08644670248031616,
+          "nonzero": 800
+        }
+      ],
+      "non_finite": [],
+      "nonzero_share": 1.0,
+      "passed": true,
+      "per_module": {
+        "down_proj:lora_A": {
+          "count": 64,
+          "nonzero": 64,
+          "norm_sum": 0.310464
+        },
+        "down_proj:lora_B": {
+          "count": 64,
+          "nonzero": 64,
+          "norm_sum": 0.630059
+        },
+        "gate_proj:lora_A": {
+          "count": 64,
+          "nonzero": 64,
+          "norm_sum": 0.330722
+        },
+        "gate_proj:lora_B": {
+          "count": 64,
+          "nonzero": 64,
+          "norm_sum": 0.872287
+        },
+        "k_proj:lora_A": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.009414
+        },
+        "k_proj:lora_B": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.087673
+        },
+        "o_proj:lora_A": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.069794
+        },
+        "o_proj:lora_B": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.166338
+        },
+        "other:lora_A": {
+          "count": 96,
+          "nonzero": 96,
+          "norm_sum": 0.307341
+        },
+        "other:lora_B": {
+          "count": 96,
+          "nonzero": 96,
+          "norm_sum": 1.058213
+        },
+        "out_proj:lora_A": {
+          "count": 48,
+          "nonzero": 48,
+          "norm_sum": 0.178083
+        },
+        "out_proj:lora_B": {
+          "count": 48,
+          "nonzero": 48,
+          "norm_sum": 0.48015
+        },
+        "q_proj:lora_A": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.082695
+        },
+        "q_proj:lora_B": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.184131
+        },
+        "up_proj:lora_A": {
+          "count": 64,
+          "nonzero": 64,
+          "norm_sum": 0.407659
+        },
+        "up_proj:lora_B": {
+          "count": 64,
+          "nonzero": 64,
+          "norm_sum": 0.973107
+        },
+        "v_proj:lora_A": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.043948
+        },
+        "v_proj:lora_B": {
+          "count": 16,
+          "nonzero": 16,
+          "norm_sum": 0.233357
+        }
+      },
+      "total_grad_norm": 0.29174415469967563
+    },
+    "policy": {
+      "adapter_params": 108789760,
+      "dtype": "torch.bfloat16",
+      "passed": true,
+      "relaxed": false
+    },
+    "vllm": {
+      "deterministic": true,
+      "healthy": true,
+      "kv_cache": {
+        "kv_cache_tokens": 128000,
+        "maximum_concurrency": 31.25
+      },
+      "passed": true,
+      "prompts": 4,
+      "server_kwargs": {
+        "gpu_memory_utilization": 0.35,
+        "max_model_len": 4096,
+        "max_num_seqs": 192
+      }
+    },
+    "worst_case_step": {
+      "free_before_gib": 39.573,
+      "headroom_gib": 31.856,
+      "nvidia_smi_total_gib": 140.4013671875,
+      "nvidia_smi_used_gib": 111.9736328125,
+      "passed": true,
+      "peak_reserved_delta_gib": 7.717,
+      "step_seconds": 518.293,
+      "worst": {}
+    }
+  },
+  "chosen_gdn_kernels": "fla",
+  "model_revisions": {
+    "bf16": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "fp8": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+  },
+  "passed": true,
+  "schema": "masala-v06-modal-s1-receipt-v1",
+  "seconds": 761.795,
+  "vllm_mode": "cudagraph"
+}

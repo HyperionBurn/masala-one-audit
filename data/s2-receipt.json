@@ -1,0 +1,2069 @@
+{
+  "checker": {
+    "measured": 96,
+    "policies_per_second": 7.538,
+    "seconds": 12.736
+  },
+  "discovery_eval_cost": {
+    "C0": {
+      "hf_primer_calls": 0,
+      "hf_primer_seconds": 0.0,
+      "other_seconds": 67.543,
+      "seconds": 172.642,
+      "vllm_responder_calls": 8,
+      "vllm_responder_seconds": 105.1
+    },
+    "C3": {
+      "hf_primer_calls": 8,
+      "hf_primer_seconds": 96.473,
+      "other_seconds": 53.838,
+      "seconds": 262.564,
+      "vllm_responder_calls": 8,
+      "vllm_responder_seconds": 112.254
+    }
+  },
+  "discovery_eval_estimate": {
+    "methods": {
+      "non_primer": [
+        "C0",
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "primer": [
+        "C3",
+        "A_GAP",
+        "A_CP"
+      ]
+    },
+    "per_method_seconds": {
+      "A_CP": 3150.768,
+      "A_GAP": 3150.768,
+      "C0": 2071.704,
+      "C1": 2071.704,
+      "C2": 2071.704,
+      "C3": 3150.768,
+      "C4": 2071.704
+    },
+    "per_method_usd": {
+      "A_CP": 5.0329,
+      "A_GAP": 5.0329,
+      "C0": 3.3093,
+      "C1": 3.3093,
+      "C2": 3.3093,
+      "C3": 5.0329,
+      "C4": 3.3093
+    },
+    "per_task_round_seconds": {
+      "C0": 10.790125,
+      "C3": 16.41025
+    },
+    "rounds": 8,
+    "seconds": 17739.12,
+    "total_tasks": 24,
+    "usd": 28.3358
+  },
+  "discovery_eval_seconds_estimate": 17739.12,
+  "discovery_eval_usd_estimate": 28.3358,
+  "environment": {
+    "bitsandbytes": "0.49.2",
+    "peft": "0.21.2",
+    "python": "/opt/masala/.venv-reference/bin/python",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.21.0",
+    "vllm_mode": "cudagraph"
+  },
+  "ladder": {
+    "10.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 5
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 22
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 22
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 6260.325189113991,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 22,
+        "units_per_arm": 10.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "10.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 6
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 24
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 24
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 6573.34144856969,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 24,
+        "units_per_arm": 10.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "11.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 6
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 25
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 25
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 6886.35770802539,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 25,
+        "units_per_arm": 11.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "11.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 6
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 26
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 26
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 7199.3739674810895,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 26,
+        "units_per_arm": 11.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "12.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 6
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 27
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 27
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 7512.390226936789,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 27,
+        "units_per_arm": 12.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "12.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 7
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 28
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 28
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 7825.406486392489,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 28,
+        "units_per_arm": 12.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "13.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 7
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 29
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 29
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 8138.422745848188,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 29,
+        "units_per_arm": 13.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "13.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16"
+      ],
+      "confirmations": 1,
+      "decision": "proceed",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 1536,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 7
+        },
+        {
+          "confirmed_seconds": 215.8332920989999,
+          "full_step_seconds": 215.8332920989999,
+          "kind": "confirmed",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "predicted_seconds": 272.9220699079999,
+          "steps_achievable": 39
+        }
+      ],
+      "min_steps": 30,
+      "steps": {
+        "affordable_seconds": 8451.439005303888,
+        "full_step_seconds": 215.8332920989999,
+        "steps_achievable": 39,
+        "units_per_arm": 13.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "14.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16"
+      ],
+      "confirmations": 1,
+      "decision": "proceed",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 1536,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 4
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 8
+        },
+        {
+          "confirmed_seconds": 215.8332920989999,
+          "full_step_seconds": 215.8332920989999,
+          "kind": "confirmed",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "predicted_seconds": 272.9220699079999,
+          "steps_achievable": 40
+        }
+      ],
+      "min_steps": 30,
+      "steps": {
+        "affordable_seconds": 8764.455264759586,
+        "full_step_seconds": 215.8332920989999,
+        "steps_achievable": 40,
+        "units_per_arm": 14.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "5.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 1
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 11
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 11
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 3130.1625945569954,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 11,
+        "units_per_arm": 5.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "5.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 1
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 12
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 12
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 3443.178854012695,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 12,
+        "units_per_arm": 5.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "6.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 1
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 13
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 13
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 3756.1951134683945,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 13,
+        "units_per_arm": 6.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "6.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 1
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 3
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 14
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 14
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 4069.211372924094,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 14,
+        "units_per_arm": 6.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "7.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 4
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 16
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 16
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 4382.227632379793,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 16,
+        "units_per_arm": 7.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "7.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 4
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 17
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 17
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 4695.243891835493,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 17,
+        "units_per_arm": 7.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "8.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 4
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 18
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 18
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 5008.2601512911915,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 18,
+        "units_per_arm": 8.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "8.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 4
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 19
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 19
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 5321.276410746892,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 19,
+        "units_per_arm": 8.5,
+        "units_per_hour": 5.7505
+      }
+    },
+    "9.0": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 5
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 20
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 20
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 5634.292670202592,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 20,
+        "units_per_arm": 9.0,
+        "units_per_hour": 5.7505
+      }
+    },
+    "9.5": {
+      "applied_rungs": [
+        "G 8->4",
+        "prompts_per_step 64->16",
+        "max_tokens 1.5k->768"
+      ],
+      "confirmations": 0,
+      "decision": "stop",
+      "final_plan": {
+        "G": 4,
+        "arm": "A_GAP",
+        "chunk_steps": 1,
+        "heldout_family": "deadline_queue",
+        "k": 2,
+        "ladder_applied": [
+          "G 8->4",
+          "prompts_per_step 64->16",
+          "max_tokens 1.5k->768"
+        ],
+        "lam": 0.5,
+        "lora_alpha": 32,
+        "lora_rank": 16,
+        "lr": 1e-05,
+        "max_steps": 30,
+        "model_id": "Qwen/Qwen3.8-27B",
+        "norm_stats": {
+          "d_scale": 1.0,
+          "q_scale": 1.0
+        },
+        "primer_max_tokens": 96,
+        "primer_temperature": 1.0,
+        "primer_top_p": 0.9,
+        "prompts_per_step": 16,
+        "responder_max_tokens": 768,
+        "responder_temperature": 1.0,
+        "responder_top_p": 1.0,
+        "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+        "schema": "masala-v05-grpo-plan-v1",
+        "task_split": "train",
+        "train_families": [
+          "local_routing",
+          "perishable_inventory"
+        ],
+        "units_cap": 30.0
+      },
+      "history": [
+        {
+          "full_step_seconds": 2183.3014211029995,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 8,
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 2
+        },
+        {
+          "full_step_seconds": 1091.6560775629998,
+          "kind": "predicted",
+          "plan_fields": {
+            "prompts_per_step": 64,
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 5
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "responder_max_tokens": 1536
+          },
+          "steps_achievable": 21
+        },
+        {
+          "full_step_seconds": 272.9220699079999,
+          "kind": "predicted",
+          "plan_fields": {
+            "G": 4,
+            "prompts_per_step": 16,
+            "responder_max_tokens": 768
+          },
+          "steps_achievable": 21
+        }
+      ],
+      "min_steps": 30,
+      "reason": "ladder exhausted",
+      "steps": {
+        "affordable_seconds": 5947.308929658291,
+        "full_step_seconds": 272.9220699079999,
+        "steps_achievable": 21,
+        "units_per_arm": 9.5,
+        "units_per_hour": 5.7505
+      }
+    }
+  },
+  "lambda_calibration": {
+    "feasible": false,
+    "hi": 0.0,
+    "lam_new": 0.0,
+    "lam_x": 0.0,
+    "lo": 0.0,
+    "passing": 12,
+    "reason": "degenerate variance",
+    "theta": 1.0,
+    "var_n": 0.0,
+    "var_q": 0.004772410597153796
+  },
+  "model": {
+    "adapter_params": 108789760,
+    "attn_implementation": "sdpa",
+    "dtype": "torch.bfloat16",
+    "gdn_kernels": "fla",
+    "gdn_resolution": {
+      "causal_conv1d_fn": {
+        "implementation": "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+        "is_torch_fallback": true,
+        "module": "transformers.models.qwen3_5.modeling_qwen3_5"
+      },
+      "causal_conv1d_update": {
+        "implementation": "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+        "is_torch_fallback": true,
+        "module": "transformers.models.qwen3_5.modeling_qwen3_5"
+      },
+      "torch_chunk_gated_delta_rule": {
+        "implementation": "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+        "is_torch_fallback": false,
+        "module": "fla.ops.gated_delta_rule.chunk"
+      },
+      "torch_recurrent_gated_delta_rule": {
+        "implementation": "fla.ops.gated_delta_rule.fused_recurrent.fused_recurrent_gated_delta_rule",
+        "is_torch_fallback": false,
+        "module": "fla.ops.gated_delta_rule.fused_recurrent"
+      }
+    },
+    "policy_weights": "bf16",
+    "snapshot": "/models/bf16-snapshot"
+  },
+  "passed": true,
+  "peak_reserved_gib": 60.227,
+  "recommended": {
+    "eval_tasks_feasible": false,
+    "ladder_rung": [
+      "G 8->4",
+      "prompts_per_step 64->16"
+    ],
+    "lam_new": 0.5,
+    "lam_x": 0.25,
+    "prompts_per_step": 16,
+    "theta": 1.0,
+    "units_per_arm": 13.5
+  },
+  "s1_skip_evidence": {
+    "bundle_source_id": "9e996193b1b27967c9b7313ccc5d9d3a404ed33bc243fdfba53bf065f9685964",
+    "legacy_receipt": false,
+    "model_revisions": {
+      "bf16": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "fp8": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+    },
+    "s1_receipt_sha256": "ffd015b6af417d6f594421843af1f57a789a5a7cfd311e7a34eba51fd4346a32"
+  },
+  "schema": "masala-v06-s2-receipt-v1",
+  "seconds": 2084.992,
+  "step_times": {
+    "A_CP": {
+      "loss": -1.4144342891597717e-05,
+      "peak_reserved_gib": 60.227,
+      "phases": {
+        "forward_backward_optimizer": 131.32951787499996,
+        "primer_generate": 108.29278635399999,
+        "responder_generate": 67.86613430400007,
+        "reward": 0.013543619000074614,
+        "scoring": 128.24498046600002
+      },
+      "primer_prompt_tokens_max": 583,
+      "seconds": 435.7579129200001,
+      "token_counts": {
+        "primer_rows": 128,
+        "primer_tokens_mean": 89.875,
+        "primer_tokens_total": 11504,
+        "responder_rows": 256,
+        "responder_tokens_max": 1508,
+        "responder_tokens_mean": 462.3671875,
+        "responder_tokens_total": 118366
+      }
+    },
+    "A_GAP": {
+      "loss": -0.01781278502312489,
+      "peak_reserved_gib": 60.227,
+      "phases": {
+        "forward_backward_optimizer": 223.407397049,
+        "primer_generate": 143.26487641,
+        "responder_generate": 67.53103586399999,
+        "reward": 0.004506698000000142,
+        "scoring": 111.61485574899996
+      },
+      "primer_prompt_tokens_max": 873,
+      "seconds": 545.8334057929999,
+      "token_counts": {
+        "primer_rows": 128,
+        "primer_tokens_mean": 91.71875,
+        "primer_tokens_total": 11740,
+        "responder_rows": 256,
+        "responder_tokens_max": 1488,
+        "responder_tokens_mean": 501.07421875,
+        "responder_tokens_total": 128275
+      }
+    }
+  },
+  "theta": 1.0,
+  "theta_grid": {
+    "0.8": {
+      "passed": 20,
+      "per_family": {
+        "local_routing": {
+          "passed": 6,
+          "rate": 0.1875,
+          "total": 32
+        },
+        "perishable_inventory": {
+          "passed": 14,
+          "rate": 0.4375,
+          "total": 32
+        }
+      },
+      "rate": 0.3125,
+      "total": 64
+    },
+    "0.85": {
+      "passed": 19,
+      "per_family": {
+        "local_routing": {
+          "passed": 5,
+          "rate": 0.15625,
+          "total": 32
+        },
+        "perishable_inventory": {
+          "passed": 14,
+          "rate": 0.4375,
+          "total": 32
+        }
+      },
+      "rate": 0.296875,
+      "total": 64
+    },
+    "0.9": {
+      "passed": 19,
+      "per_family": {
+        "local_routing": {
+          "passed": 5,
+          "rate": 0.15625,
+          "total": 32
+        },
+        "perishable_inventory": {
+          "passed": 14,
+          "rate": 0.4375,
+          "total": 32
+        }
+      },
+      "rate": 0.296875,
+      "total": 64
+    },
+    "0.95": {
+      "passed": 19,
+      "per_family": {
+        "local_routing": {
+          "passed": 5,
+          "rate": 0.15625,
+          "total": 32
+        },
+        "perishable_inventory": {
+          "passed": 14,
+          "rate": 0.4375,
+          "total": 32
+        }
+      },
+      "rate": 0.296875,
+      "total": 64
+    },
+    "1.0": {
+      "passed": 15,
+      "per_family": {
+        "local_routing": {
+          "passed": 5,
+          "rate": 0.15625,
+          "total": 32
+        },
+        "perishable_inventory": {
+          "passed": 10,
+          "rate": 0.3125,
+          "total": 32
+        }
+      },
+      "rate": 0.234375,
+      "total": 64
+    }
+  },
+  "theta_summary": {
+    "categories": {
+      "below_theta_1.0": 9,
+      "compile_failed": 39,
+      "passed": 15,
+      "violation": 1
+    },
+    "finish_length_count": 0,
+    "output_tokens_max": 951,
+    "output_tokens_mean": 459.53125,
+    "per_family": {
+      "local_routing": {
+        "below_theta_1.0": 4,
+        "compile_failed": 22,
+        "passed": 5,
+        "violation": 1
+      },
+      "perishable_inventory": {
+        "below_theta_1.0": 5,
+        "compile_failed": 17,
+        "passed": 10
+      }
+    },
+    "samples": 64
+  },
+  "units_per_hour": 5.7505
+}

@@ -1,0 +1,113 @@
+{
+ "schema": "masala-v06-prereg",
+ "status": "DRAFT (lead-authored 2026-12-09; infra/budget revised 2026-12-10 for the Modal H200 path before any data); frozen after the Modal session-1 Stage-2 measurement; supersedes evaluation/v05/gates.draft.json as the central experiment",
+ "question": "Does a primer trained to fill gaps in an archive of verified strategies (Gap Priming) discover more distinct working strategies on unseen task families than (a) the same untrained model reading the same archive and (b) a Creative-Priming replication?",
+ "prior_art": [
+  "Creative Priming arXiv 2611.11740 (batch-diversity primer, no archive)",
+  "In-context QD / HELIX / PACEvolve++ / CURIO (archive or test-time learning per problem, not amortized across families)",
+  "QD-GRPO (anonymous NeurIPS 2026 workshop, OpenTeams): GRPO + MAP-Elites archive bonus on a single generator in a simulated idea-vector env; nearest reward-side precedent",
+  "Team-GRPO arXiv 2611.02404 (estimator adopted)"
+ ],
+ "infra": "Modal H200 141 GB (sm_90). Primer policy: Qwen3.8-27B @1d4bf0f2 in BF16 + LoRA (HF transformers; same LoRA targets, rank and alpha as v0.5), gated-delta-rule kernels from flash-linear-attention only if the Stage-1 kernel-equivalence gate passes, otherwise the torch reference kernels; primers are sampled by that same HF policy, so rollouts stay exactly on-policy. Responder: frozen Qwen3.8-27B-FP8 @c3a462cc in vLLM 0.34.0 (unchanged). A Modal Stage-1 receipt is required before Stage 2. All arms and controls use the identical infra. The Colab G4 NF4 path remains a fallback; if it is used instead, this field is re-frozen before any training.",
+ "domain": {
+  "tasks": "masala_inventive_tasks_v2, three families",
+  "heldout_family": {
+   "method": "sorted(families)[int(sha256(b'masala-v06-heldout-family-draw'),16) % 3]",
+   "value": "recorded at freeze"
+  },
+  "train_families": "the other two; held-out family never sampled in training",
+  "heldout_tasks": 24,
+  "heldout_split": "holdout",
+  "task_seed": "recorded at freeze"
+ },
+ "archive": {
+  "cell_rule": "a passing response opens a new cell iff min bd_distance(descriptor, every archive exemplar) > tau",
+  "tau": 0.18,
+  "exemplar": "first passing descriptor that opened the cell (never replaced)",
+  "summary": "masala_v06_gap.describe_cell: action/wait/error shares plus, per decision dimension, the dominant bucket and its share among acting decisions (<= 40 words per cell); at most 8 cells shown, most recent first",
+  "seed": "empty at the start of every evaluation run (all methods)"
+ },
+ "arms": {
+  "A_GAP": {
+   "trained": true,
+   "prompt": "gap_primer (task + archive summary)",
+   "reward": "gap_reward",
+   "lam_new": "TBD_STAGE2 (initial 0.5; calibrated so Var(lam_new*N) in [0.1,1.0]*Var(q))",
+   "units": 30
+  },
+  "A_CP": {
+   "trained": true,
+   "prompt": "v0.5 primer template (no archive)",
+   "reward": "cp_reward (product form of 2611.11740 with checker quality and BD diversities)",
+   "units": 30
+  },
+  "A_GAPX": {
+   "trained": true,
+   "prompt": "gap_primer + up to 2 foreign-family winning cells",
+   "reward": "gap_reward + lam_x * transfer bonus",
+   "units": 30,
+   "conditional": "dropped at planning (2026-12-10): the USD-30 Modal budget covers two trained arms",
+   "status": "dropped"
+  }
+ },
+ "controls": {
+  "C0": "plain responder sampling, no primer",
+  "C1": "Verbalized Sampling (v0.5 responder_vs)",
+  "C2": "SEPO evolved system-prompt ensemble (masala_v06_sepo), evolved on train families only",
+  "C3": "untrained primer (adapter disabled) with the identical gap_primer prompt and archive loop -- the decisive control",
+  "C4": "untrained primer, v0.5 primer template, no archive"
+ },
+ "training": {
+  "G": 8,
+  "k": 2,
+  "lr": 1e-05,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "min_optimizer_steps_per_arm": 30,
+  "prompts_per_step": "TBD_STAGE2",
+  "archive_curriculum": "per training prompt, archive = a uniformly random subset of size m ~ U{0..6} of that task's known cells (seeded from compiled ontology baselines, then grown with passing training rollouts)",
+  "required_steps_ladder": "as v0.5: G 8->4, prompts_per_step 64->16, max_tokens 1.5k->768"
+ },
+ "rewards": {
+  "gate": "non-passing responses keep the v0.5 response_reward (hard violation / checker error penalties)",
+  "gap_reward": "passing response: q_scaled + lam_new * share; novelty n = clip((d_min - 0.09)/(0.18 - 0.09), 0, 1) with d_min = min bd_distance to archive exemplars (1.0 if archive empty); responses in the same group with n > 0 are clustered (bd.cluster, tau 0.18) and each gets n / cluster_size (no double credit for one new cell); primer reward = mean over its k responses",
+  "transfer_bonus": "A_GAPX only: +lam_x (TBD_STAGE2, initial 0.25) for a passing response with n = 1 whose primer names a foreign cell as its source",
+  "cp_reward": "primer reward = Cbar * (eps + D_intra) * (eps + D_inter), Cbar = mean v0.5 response_reward of its k responses clipped to [0,1], D_* = v0.5 intra/inter BD diversities, eps = 0.05",
+  "advantages": "Team-GRPO (arXiv 2611.02404, eq. 6) for every trained arm: A_k = R(G) - G/(G-1) * R(G minus primer k), where R(S) = sum of primer rewards recomputed as if S were the whole group (archive fixed during the step). Rationale: gap_reward (shared credit for a new cell) and cp_reward (inter-diversity) depend on groupmates; the leave-one-out/GRPO baseline turns such rewards into a zero-sum tournament (alpha = -1/(G-1)) and sees < half of the bonus."
+ },
+ "evaluation": {
+  "discovery_loop": "per held-out task and method: 8 rounds x 8 responder samples (N = 64); each round the method proposes from the current archive (methods without archive ignore it); new passing cells are added after each round",
+  "seeds": "identical responder seeds across methods per (task, round, slot)",
+  "decoding": "responders temperature 1.0 top-p 1.0; primers temperature 1.0 top-p 0.9",
+  "primary_endpoint": "discovery AUC = mean over N in {8,16,32,64} of cumulative distinct cells, per task",
+  "primary_comparisons": [
+   "A_GAP vs C3",
+   "A_GAP vs A_CP"
+  ],
+  "test": "paired per task, one-sided, task-level bootstrap (10,000 resamples) of the mean AUC difference; Holm correction over the two primary comparisons; alpha 0.05",
+  "success": "both primary comparisons significant after Holm and A_GAP pass rate non-inferior to C3 (lower 95% bound of the difference > -0.05)",
+  "secondary": [
+   "cells at N=64",
+   "pass rate",
+   "best utility q",
+   "time-to-first-new-cell",
+   "A_GAPX transfer rate (share of new cells credited to a foreign source)",
+   "A_GAP vs C2 and C0/C1 AUC",
+   "cells at N=64 under strict theta = 1.0"
+  ],
+  "exploratory": [
+   "NoveltyBench and AlienBench with primers transferred to the responder",
+   "engine components (retrieval, self-distance novelty, blind framing) ablations"
+  ],
+  "dev_reads_cap": 4
+ },
+ "abort_and_stop": "as v0.5 (hard-violation spike, KL blow-up, NaN, budget ceiling); additionally stop A_GAP if training-batch pass rate falls below 0.5x the step-0 rate for 5 consecutive steps",
+ "budget": "Hard cap: USD 30 of Modal compute, priced at the all-in container rate (GPU + requested CPU cores + requested memory) from modal/rates.json; 'units' are USD. Per-arm units are set at freeze from the session-1 ledger: units_per_arm = (cap - actual spend to date - 1.2 x the Stage-2 discovery-eval estimate - 1.5 margin) / 2, and the required-steps ladder is applied until min_optimizer_steps_per_arm fits. A_GAPX is dropped at planning (the budget covers two arms). If the eval estimate exceeds its reserve, C1 is dropped next. Reaching the cap stops the run as incomplete (resumable after an explicit top-up); training is never silently shortened below min_optimizer_steps_per_arm.",
+ "pass_threshold": {
+  "definition": "a response passes iff it has no hard violation, no checker error, and q = mean_normalized >= theta (q = candidate utility / best strong-baseline utility per seed, averaged; theta = 1.0 means matching or beating the best known heuristic on average)",
+  "rule": "Stage 2 measures the C0 per-response pass rate on train-family dev tasks at theta in {1.0, 0.95, 0.9, 0.85, 0.8}. theta = 1.0 if its rate >= 0.10; otherwise the largest grid value with rate >= 0.10; if none reaches 0.10, stop and report (no training).",
+  "value": "TBD_STAGE2",
+  "scope": "the frozen theta is used everywhere: training gate, archive admission, evaluation cells, pass-rate non-inferiority",
+  "secondary": "cells and pass rate at strict theta = 1.0 are always reported"
+ }
+}
